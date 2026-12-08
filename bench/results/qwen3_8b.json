@@ -1,0 +1,133 @@
+{
+ "model": "qwen3:8b",
+ "started": "2026-12-09 04:09:15",
+ "mem_free_before": 55,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_predict": 700
+ },
+ "runs": [
+  {
+   "name": "explain",
+   "wall_s": 3.21,
+   "gen_tokens": 88,
+   "gen_s": 2.95,
+   "gen_tok_s": 29.8,
+   "prompt_tokens": 57,
+   "prefill_tok_s": 244.2,
+   "thai_chars": 155,
+   "thai_chars_per_s": 48.3,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "ท้องฟ้าเป็นสีฟ้าเพราะแสงอาทิตย์ที่ตกมาถูกบรรยากาศของโลกกรอง แสงสีฟ้ามีความยาวคลื่นสั้น จึงถูกกระเจิงมากกว่าสีอื่น ทำให้เรามองเห็นท้องฟ้าเป็นสีฟ้าเมื่อไม่มีเมฆ"
+  },
+  {
+   "name": "write",
+   "wall_s": 3.01,
+   "gen_tokens": 76,
+   "gen_s": 2.64,
+   "gen_tok_s": 28.8,
+   "prompt_tokens": 87,
+   "prefill_tok_s": 258.9,
+   "thai_chars": 124,
+   "thai_chars_per_s": 41.2,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "ขออภัยที่รบกวนครับ/ค่ะ ขอเลื่อนส่งรายงานจากวันศุกร์เป็นวันจันทร์ เนื่องจากยังรอตัวเลขยอดขายจากฝ่ายบัญชีอยู่ครับ/ค่ะ ขอบคุณครับ/ค่ะ"
+  },
+  {
+   "name": "summarize",
+   "wall_s": 8.58,
+   "gen_tokens": 174,
+   "gen_s": 6.34,
+   "gen_tok_s": 27.4,
+   "prompt_tokens": 535,
+   "prefill_tok_s": 247.7,
+   "thai_chars": 266,
+   "thai_chars_per_s": 31.0,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "1. การไฟฟ้าส่วนภูมิภาคคิดค่าไฟแบบอัตราก้าวหน้า ทำให้การใช้ไฟมากขึ้นต้องจ่ายแพงขึ้น  \n2. วิธีประหยัดไฟรวมถึงการตั้งอุณหภูมิแอร์ที่ 20 องศา ล้างแผ่นกรอง และเลือกเครื่องใช้ไฟฟ้าประหยัดไฟเบอร์ 5  \n3. ควรคำนวณค่าไฟของอุปกรณ์ที่ใช้ตลอดเวลา เช่น การ์ดจอ อย่างถูกต้องเพื่อหลีกเลี่ยงค่าใช้จ่ายสูงเกินไป"
+  },
+  {
+   "name": "translate",
+   "wall_s": 6.73,
+   "gen_tokens": 170,
+   "gen_s": 6.14,
+   "gen_tok_s": 27.7,
+   "prompt_tokens": 108,
+   "prefill_tok_s": 209.4,
+   "thai_chars": 296,
+   "thai_chars_per_s": 44.0,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "การใช้โมเดลภาษาบนคอมพิวเตอร์ของคุณช่วยรักษาข้อมูลของคุณให้เป็นส่วนตัว และไม่มีค่าใช้จ่ายต่อข้อความแต่ละข้อ อย่างไรก็ตาม คำตอบแรกอาจใช้เวลาสักพักหน่อย เพราะโมเดลต้องโหลดเข้าสู่หน่วยความจำ ถ้าคอมพิวเตอร์ของคุณมีหน่วยความจำ 16 GB โมเดลที่มีพารามิเตอร์ 7-8 พันล้านตัวมักจะเป็นจุดสมดุลที่ดีระหว่างความเร็วและความแม่นยำ"
+  },
+  {
+   "name": "math",
+   "wall_s": 12.8,
+   "gen_tokens": 345,
+   "gen_s": 12.34,
+   "gen_tok_s": 28.0,
+   "prompt_tokens": 93,
+   "prefill_tok_s": 264.2,
+   "thai_chars": 283,
+   "thai_chars_per_s": 22.1,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {
+    "correct": true
+   },
+   "output": "เพื่อให้จ่ายน้อยที่สุด ต้องใช้โปร \"ซื้อ 3 แถม 1\" ให้ได้มากที่สุด\n\n1. โปร \"ซื้อ 3 แถม 1\" หมายถึง ถ้าซื้อ 3 ตัว จะได้ 1 ตัวฟรี รวม 4 ตัว\n2. ต้องการ 10 ตัว ให้คำนวณว่าสามารถใช้โปรได้กี่รอบ:\n\n- 1 รอบ = 4 ตัว\n- 10 ÷ 4 = 2 รอบ (ได้ 8 ตัว) แล้วเหลือ 2 ตัว\n\n3. ใช้โปร 2 รอบ = 2 × 4 = 8 ตัว  \n4. ต้องซื้อเพิ่ม 2 ตัว\n\n5. ราคาต่อตัว = 250 บาท  \n- 2 รอบ × 3 ตัว = 6 ตัว (ซื้อจริง 6 ตัว ได้ 8 ตัวรวม)  \n- ซื้อเพิ่ม 2 ตัว\n\n6. รวมทั้งหมด = 6 + 2 = 8 ตัว (ซื้อจริง)  \n- ราคา = 8 × 250 = **2,000 บาท**\n\n✅ **ตอบ: 2,000 บาท**"
+  },
+  {
+   "name": "thai_culture",
+   "wall_s": 4.33,
+   "gen_tokens": 113,
+   "gen_s": 3.99,
+   "gen_tok_s": 28.3,
+   "prompt_tokens": 63,
+   "prefill_tok_s": 235.7,
+   "thai_chars": 179,
+   "thai_chars_per_s": 41.3,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {
+    "correct": false,
+    "says_month12": false
+   },
+   "output": "วันลอยกระทงตรงกับวันที่ 14 เดือน 11 ตามปฏิทินจันทรคติไทย ซึ่งตรงกับวันศุกร์หรือเสาร์ในปีที่ผ่านมา โดยคนไทยนิยมลอยกระทงเพื่อขอขมาพระแม่คงคา พร้อมกับทำบุญและสวดมนต์ขอพรเพื่อความเป็นสุขในปีใหม่"
+  }
+ ],
+ "cold_load_s": 6.83,
+ "warmup_wall_s": 7.21,
+ "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.1 GB    100% GPU     4096       llamacpp    4 minutes from now",
+ "ollama_ps_after": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.1 GB    100% GPU     4096       llamacpp    4 minutes from now",
+ "mem_free_after": 17,
+ "summary": {
+  "median_gen_tok_s": 28.3,
+  "median_prefill_tok_s": 247.7,
+  "median_thai_chars_per_s": 41.3,
+  "tokens_per_thai_char": 0.74,
+  "cjk_leak_runs": 0,
+  "math_correct": true,
+  "culture_correct": false
+ }
+}

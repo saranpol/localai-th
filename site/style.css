@@ -1,0 +1,80 @@
+/* รัน AI เอง — engineering-paper palette */
+:root{
+  --paper:#F3F6F4; --grid:#DCE5E0; --ink:#16202A; --ink2:#4A5865;
+  --led:#E8A317; --pcb:#2F6F5E; --brick:#A8412E; --card:#FFFFFF;
+  --measure:72ch;
+}
+*{box-sizing:border-box}
+html{font-size:17px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"IBM Plex Sans Thai","Noto Sans Thai",system-ui,sans-serif;line-height:1.75;
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:28px 28px;background-attachment:fixed}
+a{color:var(--pcb);text-underline-offset:3px}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--led);outline-offset:2px}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.read{max-width:var(--measure)}
+header.top{background:var(--ink);color:#fff}
+header.top .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:baseline;padding-top:12px;padding-bottom:12px}
+.logo{font-weight:700;font-size:1.15rem;color:#fff;text-decoration:none;margin-right:auto}
+.logo b{color:var(--led);font-weight:700}
+header.top nav a{color:#C9D3DA;text-decoration:none;font-size:.92rem}
+header.top nav a:hover,header.top nav a[aria-current]{color:#fff;text-decoration:underline}
+header.top nav{display:flex;flex-wrap:wrap;gap:4px 16px}
+main{background:rgba(243,246,244,.92);padding:28px 0 48px}
+h1{font-size:2.1rem;line-height:1.3;margin:.2em 0 .4em;letter-spacing:-.01em}
+h2{font-size:1.45rem;line-height:1.35;margin:2em 0 .5em;padding-top:.6em;border-top:2px solid var(--ink)}
+h3{font-size:1.12rem;margin:1.6em 0 .3em}
+p,li{max-width:var(--measure)}
+.lede{font-size:1.12rem;color:var(--ink2)}
+.stamp{display:inline-block;font-size:.85rem;color:var(--ink2);border:1px solid var(--ink2);padding:1px 10px;border-radius:3px;margin:0 0 6px}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:.92rem;margin:1em 0}
+th,td{border:1px solid #B9C6BF;padding:6px 9px;text-align:left;vertical-align:top}
+th{background:#E6EDE9;font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.ok{color:var(--pcb);font-weight:600}.no{color:var(--brick);font-weight:600}
+.verdict{border-left:6px solid var(--pcb);background:var(--card);padding:12px 18px;margin:1.2em 0;max-width:var(--measure)}
+.verdict.warn{border-left-color:var(--brick)}
+.verdict p{margin:.3em 0}
+pre,code{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.86rem}
+pre{background:var(--ink);color:#E9EEF1;padding:12px 14px;overflow-x:auto;border-radius:4px;line-height:1.5}
+pre .c{color:#8FA3B0}
+code{background:#E3EAE6;padding:1px 5px;border-radius:3px}
+pre code{background:none;padding:0}
+ol.steps>li{margin:.6em 0}
+.buy{display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:center;background:var(--card);border:1px solid #B9C6BF;padding:12px 14px;margin:10px 0;max-width:760px}
+.buy .nm{font-weight:600}
+.buy .meta{font-size:.86rem;color:var(--ink2);grid-column:1}
+.buy .pr{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.1rem;text-align:right}
+.buy a.btn{grid-column:2;justify-self:end}
+a.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:6px 14px;border-radius:3px;font-size:.92rem;white-space:nowrap}
+a.btn:hover{background:var(--pcb);color:#fff}
+.disc{font-size:.85rem;color:var(--ink2);max-width:var(--measure)}
+footer{background:var(--ink);color:#C9D3DA;font-size:.88rem;padding:26px 0}
+footer a{color:#fff}
+/* hero replay: the one bold thing */
+.replay{background:var(--ink);color:#E9EEF1;border-radius:6px;padding:16px 18px 18px;margin:18px 0 8px}
+.replay .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.replay button{font:inherit;font-size:.88rem;background:transparent;color:#C9D3DA;border:1px solid #4A5865;border-radius:3px;padding:3px 10px;cursor:pointer}
+.replay button[aria-pressed=true]{background:var(--led);color:var(--ink);border-color:var(--led);font-weight:600}
+.replay .q{color:#8FA3B0;font-size:.92rem;margin:0 0 8px}
+.replay .out{min-height:9.5em;white-space:pre-wrap;font-size:1.02rem;line-height:1.7}
+.replay .out:after{content:"▍";color:var(--led);animation:blink 1s steps(1) infinite}
+.replay .meter{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:10px;font-size:.88rem;color:#C9D3DA;font-variant-numeric:tabular-nums}
+.replay .meter b{color:var(--led);font-size:1.25rem}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.replay .out:after{animation:none}}
+/* calculator */
+.calc{background:var(--card);border:2px solid var(--ink);padding:16px 18px;max-width:760px}
+.calc label{display:block;font-weight:600;margin:.8em 0 .2em}
+.calc select,.calc input{font:inherit;padding:5px 8px;border:1px solid #8C9A93;border-radius:3px;width:100%;max-width:420px;background:#fff}
+.calc .res{margin-top:16px;border-top:2px dashed #8C9A93;padding-top:12px}
+.calc .big{font-size:1.5rem;font-weight:700}
+.calc .row{display:flex;justify-content:space-between;gap:12px;max-width:520px;border-bottom:1px dotted #C3CEC8;padding:3px 0}
+.calc .row span:last-child{font-variant-numeric:tabular-nums;font-weight:600}
+details{background:var(--card);border:1px solid #B9C6BF;padding:8px 12px;margin:8px 0;max-width:var(--measure)}
+details summary{cursor:pointer;font-weight:600}
+.small{font-size:.86rem;color:var(--ink2)}
+@media (max-width:600px){html{font-size:16px}h1{font-size:1.65rem}.buy{grid-template-columns:1fr}.buy .pr,.buy a.btn{justify-self:start;text-align:left;grid-column:1}}

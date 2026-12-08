@@ -1,0 +1,133 @@
+{
+ "model": "gemma4:e4b",
+ "started": "2026-12-09 04:06:25",
+ "mem_free_before": 51,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_predict": 700
+ },
+ "runs": [
+  {
+   "name": "explain",
+   "wall_s": 14.48,
+   "gen_tokens": 642,
+   "gen_s": 14.03,
+   "gen_tok_s": 45.8,
+   "prompt_tokens": 42,
+   "prefill_tok_s": 309.1,
+   "thai_chars": 385,
+   "thai_chars_per_s": 26.6,
+   "thinking_chars": 2045,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "ท้องฟ้าเป็นสีฟ้าเพราะมีปรากฏการณ์ที่เรียกว่า \"การกระเจิงของแสง\" (Scattering) ค่ะ\n\n1. แสงอาทิตย์ที่เราเห็นนั้นไม่ได้มีแค่สีขาว แต่ประกอบด้วยทุกสี (เหมือนสีรุ้ง)\n2. เมื่อแสงเหล่านี้เดินทางมาถึงโลก มันจะชนเข้ากับโมเลกุลเล็ก ๆ ในชั้นบรรยากาศของเรา\n3. โมเลกุลเหล่านี้จะทำหน้าที่ \"กระเจิง\" หรือกระจายแสงออกไปในทุกทิศทาง โดยเฉพาะแสงสีฟ้าและสีม่วง\n4. เนื่องจากแสงสีฟ้าถูกกระจายไปทั่วท้องฟ้ามากที่สุด ดวงตาของเราจึงรับรู้ว่าท้องฟ้ามีสีฟ้าค่ะ"
+  },
+  {
+   "name": "write",
+   "wall_s": 16.34,
+   "gen_tokens": 700,
+   "gen_s": 15.11,
+   "gen_tok_s": 46.3,
+   "prompt_tokens": 60,
+   "prefill_tok_s": 95.0,
+   "thai_chars": 516,
+   "thai_chars_per_s": 31.6,
+   "thinking_chars": 1796,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "length",
+   "checks": {},
+   "output": "เลือกใช้ได้ตามระดับความสนิทกับหัวหน้าค่ะ/ครับ\n\n***\n\n### 💡 ตัวเลือกที่ 1: สุภาพและเป็นทางการ (แนะนำที่สุด)\n(เหมาะสำหรับหัวหน้าที่มีความเป็นทางการสูง)\n\n> เรียน [ชื่อหัวหน้า] ค่ะ/ครับ\n>\n> รบกวนขอเลื่อนการส่งรายงานจากวันศุกร์เป็นวันจันทร์ได้ไหมคะ/ครับ\n>\n> เนื่องจากยังรอตัวเลขยอดขายที่สมบูรณ์จากฝ่ายบัญชีอยู่ค่ะ/ครับ\n>\n> จะรีบดำเนินการให้เรียบร้อยที่สุดค่ะ/ครับ ขอบคุณมากค่ะ/ครับ\n\n### 💡 ตัวเลือกที่ 2: สั้น กระชับ และเป็นกันเอง\n(เหมาะสำหรับหัวหน้าที่มีความเป็นกันเอง)\n\n> สวัสดีค่ะ/ครับ [ชื่อหัวหน้า]\n>\n> รบกวนขอเลื่อนส่งรายงานจากวันศุกร์เป็นวันจันทร์ได้ไหมคะ/ครับ\n>\n> เพราะต้องรอข้อมูลยอดขายจากฝ่ายบัญชีให้ครบ"
+  },
+  {
+   "name": "summarize",
+   "wall_s": 15.68,
+   "gen_tokens": 700,
+   "gen_s": 13.73,
+   "gen_tok_s": 51.0,
+   "prompt_tokens": 319,
+   "prefill_tok_s": 288.4,
+   "thai_chars": 39,
+   "thai_chars_per_s": 2.5,
+   "thinking_chars": 2569,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "length",
+   "checks": {},
+   "output": "นี่คือสรุป 3 ข้อสั้น ๆ:\n\n1. **ระบบคิดค่าไฟแบบอัตราก"
+  },
+  {
+   "name": "translate",
+   "wall_s": 5.59,
+   "gen_tokens": 314,
+   "gen_s": 5.26,
+   "gen_tok_s": 59.7,
+   "prompt_tokens": 93,
+   "prefill_tok_s": 644.0,
+   "thai_chars": 280,
+   "thai_chars_per_s": 50.1,
+   "thinking_chars": 851,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "การรันโมเดลภาษาบนคอมพิวเตอร์ของคุณเองจะช่วยรักษาความเป็นส่วนตัวของข้อมูลและไม่มีค่าใช้จ่ายต่อข้อความ แต่คำตอบแรกอาจใช้เวลาสองสามวินาทีในการโหลดโมเดลเข้าสู่หน่วยความจำ หากแล็ปท็อปของคุณมีหน่วยความจำ 16 GB โมเดลที่มีพารามิเตอร์เจ็ดถึงแปดพันล้านตัวมักจะเป็นจุดที่ลงตัวระหว่างความเร็วและคุณภาพ"
+  },
+  {
+   "name": "math",
+   "wall_s": 9.41,
+   "gen_tokens": 700,
+   "gen_s": 8.88,
+   "gen_tok_s": 78.8,
+   "prompt_tokens": 58,
+   "prefill_tok_s": 649.1,
+   "thai_chars": 0,
+   "thai_chars_per_s": 0.0,
+   "thinking_chars": 1957,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "length",
+   "checks": {
+    "correct": false
+   },
+   "output": ""
+  },
+  {
+   "name": "thai_culture",
+   "wall_s": 11.0,
+   "gen_tokens": 519,
+   "gen_s": 10.52,
+   "gen_tok_s": 49.3,
+   "prompt_tokens": 53,
+   "prefill_tok_s": 489.8,
+   "thai_chars": 241,
+   "thai_chars_per_s": 21.9,
+   "thinking_chars": 1570,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {
+    "correct": true,
+    "says_month12": true
+   },
+   "output": "วันลอยกระทงตรงกับคืนวันเพ็ญเดือนสิบสองตามปฏิทินจันทรคติไทย ซึ่งเป็นคืนที่พระจันทร์เต็มดวง\n\nคนไทยนิยมทำพิธีลอยกระทง โดยการทำกระทงจากวัสดุธรรมชาติและนำไปลอยในแม่น้ำลำคลอง เพื่อเป็นการขอขมาต่อพระแม่คงคา (เทพแห่งน้ำ) และเพื่อขอพรให้ชีวิตมีความสุขและโชคดี"
+  }
+ ],
+ "cold_load_s": 10.53,
+ "warmup_wall_s": 69.61,
+ "ollama_ps": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER    UNTIL              \ngemma4:e4b    eb2177adf764    9.4 GB    100% GPU     4096       mlx       4 minutes from now",
+ "ollama_ps_after": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER    UNTIL              \ngemma4:e4b    eb2177adf764    9.4 GB    100% GPU     4096       mlx       4 minutes from now",
+ "mem_free_after": 8,
+ "summary": {
+  "median_gen_tok_s": 51.0,
+  "median_prefill_tok_s": 489.8,
+  "median_thai_chars_per_s": 26.6,
+  "tokens_per_thai_char": 2.45,
+  "cjk_leak_runs": 0,
+  "math_correct": false,
+  "culture_correct": true
+ }
+}
