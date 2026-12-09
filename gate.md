@@ -63,9 +63,38 @@ Fixes made after round 2:
 - Seven sentences reworded, unsupported or wrong (E4B memory, 24GB and 32GB claims, the cheapest-12GB claim, base M1/M2, 8GB memory range).
 - Home page and Thai-models page now lead with the verdict.
 
-**Round 3, /budget/ only (reviewer D)**
+**Round 3 and 4**
 
-GATE_R3
+Round 3 ran on two queries. "สเปคคอม รัน AI" compared /budget/ with comsiam.com/ai-pc-spec-guide, and "การ์ดจอ สำหรับ AI" compared a new /gpu/ page with phirawatgeek.com/articles/vram-guide-local-ai. The /gpu/ page was split out of /budget/ because that query wants a card guide.
+
+| Page | Reviewer B | Reviewer D |
+|---|---|---|
+| /budget/ | ours | ours |
+| /gpu/ (first version) | ours | **theirs** (no plain-Thai terms, no laptop VRAM, no 70B, no Q4/Q8, no bandwidth rule, few cards) |
+
+**Fixes made to /gpu/**
+- Added a plain-Thai glossary.
+- Added a Q4/Q6/Q8 size table.
+- Added a bandwidth ÷ file-size rule, checked against our own llama-bench run (75%) and five community card results (66–85%).
+- Added 70B and multi-GPU guidance and a laptop VRAM table.
+- Added rows for the 4060 Ti 16GB, 4070/5070 and 9070 XT, plus a bandwidth column.
+- Replaced the PSU wattage with NVIDIA's per-card figures.
+- Labeled the 5090 price as the top AORUS listing.
+
+**Fixes made to /budget/:** the Mac vs GPU comparisons now name their shared source and benchmark.
+
+**Round 4, /gpu/ only (fresh reviewer D):** **ours.** "B tells me what fits; A tells me what to buy." D would send it to a dev friend.
+
+**Fixes made after round 4:**
+- **gpt-oss 20B:** the row is now hedged and says it spilled on our Mac.
+- **MoE claim:** the sentence now cites our 0.2 tok/s result.
+- **12GB:** the page now says a 12GB card fits a 14B model at Q4, tight.
+- **Thai characters per token:** corrected to 0.8–3.
+- **MacBook price comparison:** the unsourced claim is gone.
+
+**Final result: all 11 pages passed with both reviewers.** /gpu/ passed reviewer B in round 3 and reviewer D in round 4.
+
+**Remaining weakness (reviewer D):** we never ran a model on a graphics card ourselves. Every card figure is cited, and there are no prompt-processing or long-context VRAM numbers. **Next measurement to add if the site grows.**
 
 ## 4. Skip test
 Round 2 asked both reviewers:
