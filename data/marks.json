@@ -1,0 +1,20 @@
+{
+ "math": {
+  "note": "อ่านคำตอบสุดท้ายของทุกโมเดลทีละข้อ 9 ธ.ค. 2569 (ตรวจโดย Claude ไม่ใช่ regex): true = ตอบ 2,000 บาทตั้งแต่ต้น, \"fix\" = เปิดด้วยตัวเลขผิดแล้วแก้เองจนได้ 2,000, false = ผิดหรือไม่ฟันธง",
+  "marks": {
+   "gemma4:12b": true,
+   "qwen3:14b": true,
+   "qwen3:8b": true,
+   "gemma4:e4b": "fix",
+   "qwen3.5:9b": false,
+   "deepseek-r1:8b": false,
+   "qwen3.5:4b": false,
+   "llama3.1:8b": false,
+   "llama3.2:3b": false,
+   "scb10x/llama3.1-typhoon2-8b-instruct": false,
+   "scb10x/typhoon2.5-qwen3-4b": false,
+   "scb10x/typhoon2.1-gemma3-12b": false,
+   "iapp/chinda-qwen3-4b": false
+  }
+ }
+}

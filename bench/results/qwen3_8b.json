@@ -122,9 +122,9 @@
  "ollama_ps_after": "NAME        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:8b    500a1f067a9f    5.1 GB    100% GPU     4096       llamacpp    4 minutes from now",
  "mem_free_after": 17,
  "summary": {
-  "median_gen_tok_s": 28.3,
-  "median_prefill_tok_s": 247.7,
-  "median_thai_chars_per_s": 41.3,
+  "median_gen_tok_s": 28.15,
+  "median_prefill_tok_s": 245.95,
+  "median_thai_chars_per_s": 41.25,
   "tokens_per_thai_char": 0.74,
   "cjk_leak_runs": 0,
   "math_correct": true,

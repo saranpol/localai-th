@@ -122,12 +122,12 @@
  "ollama_ps_after": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER    UNTIL              \ngemma4:e4b    eb2177adf764    9.4 GB    100% GPU     4096       mlx       4 minutes from now",
  "mem_free_after": 11,
  "summary": {
-  "median_gen_tok_s": 62.7,
-  "median_prefill_tok_s": 519.8,
-  "median_thai_chars_per_s": 144.0,
+  "median_gen_tok_s": 62.0,
+  "median_prefill_tok_s": 517.35,
+  "median_thai_chars_per_s": 135.55,
   "tokens_per_thai_char": 0.48,
   "cjk_leak_runs": 0,
-  "math_correct": true,
+  "math_correct": "fix",
   "culture_correct": true
  }
 }

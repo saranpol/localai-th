@@ -18,11 +18,12 @@ e = html.escape
 
 # ---------- benchmark data ----------
 NICE = {
-    "hf.co/typhoon-ai/typhoon2.5-qwen3-4b-gguf:Q4_K_M": "Typhoon 2.5 4B",
+    "hf.co/typhoon-ai/typhoon2.5-qwen3-4b-gguf:Q4_K_M": "Typhoon 2.5 4B (ไฟล์ HF)",
     "llama3.2:3b": "Llama 3.2 3B", "gemma4:e4b": "Gemma 4 E4B", "qwen3.5:4b": "Qwen 3.5 4B",
     "qwen3:8b": "Qwen3 8B", "llama3.1:8b": "Llama 3.1 8B", "scb10x/llama3.1-typhoon2-8b-instruct": "Typhoon 2 8B",
     "qwen3.5:9b": "Qwen 3.5 9B", "deepseek-r1:8b": "DeepSeek-R1 8B", "gemma4:12b": "Gemma 4 12B",
     "qwen3:14b": "Qwen3 14B", "gpt-oss:20b": "gpt-oss 20B",
+    "scb10x/typhoon2.5-qwen3-4b": "Typhoon 2.5 4B (ทางการ)", "scb10x/typhoon2.1-gemma3-12b": "Typhoon 2.1 12B", "iapp/chinda-qwen3-4b": "Chinda 4B (iApp)",
 }
 B = {}
 for f in glob.glob(os.path.join(ROOT, "bench/results/*.json")):
@@ -59,7 +60,7 @@ NAV = [("/", "เริ่มที่นี่"), ("/benchmark/", "ผลวั
        ("/calculator/", "คำนวณความคุ้ม"), ("/budget/", "ซื้ออะไรดีตามงบ"), ("/mac-vs-pc/", "Mac หรือการ์ดจอ"),
        ("/install-ollama/", "ติดตั้ง Ollama"), ("/install-lm-studio/", "ติดตั้ง LM Studio"), ("/faq/", "คำถามที่พบบ่อย")]
 DISC = ("ลิงก์ซื้อสินค้าในเว็บนี้เป็นลิงก์พันธมิตร (affiliate) ของร้านค้าออนไลน์ ถ้าคุณซื้อผ่านลิงก์ เราได้ค่าคอมมิชชันราว 2% "
-        "(สูงสุด ฿225 ต่อคำสั่งซื้อ) ราคาที่คุณจ่ายเท่าเดิม เราไม่รับเงินจากแบรนด์ และผลวัดทุกตัวเลขทำบนเครื่องของเราเอง")
+        "(สูงสุด ฿225 ต่อคำสั่งซื้อ) ราคาที่คุณจ่ายเท่าเดิม เราไม่รับเงินจากแบรนด์ ตัวเลขที่เราวัดเองทำบน MacBook Pro M2 Pro ของเรา ตัวเลขของเครื่องอื่นมาจากแหล่งที่ลิงก์ไว้")
 
 
 def page(path, title, desc, body, jsonld=None, scripts=""):
@@ -81,7 +82,7 @@ def page(path, title, desc, body, jsonld=None, scripts=""):
 <link rel="stylesheet" href="/style.css?v={VER}">{ld}</head>
 <body><header class="top"><div class="wrap"><a class="logo" href="/">รัน <b>AI</b> เอง</a><nav aria-label="เมนู">{nav}</nav></div></header>
 <main><div class="wrap">{body}</div></main>
-<footer><div class="wrap"><p>{e(DISC)}</p><p>ราคาอัปเดตล่าสุด {thai_date(P['checked'])} · ผลวัดทำบน MacBook Pro M2 Pro แรม 16GB ของเรา · <a href="/about/">วิธีวัดและเกี่ยวกับเรา</a></p></div></footer>
+<footer><div class="wrap"><p>{e(DISC)}</p><p>ราคาสินค้าอัปเดตล่าสุด {thai_date(P['checked'])} · <a href="/about/">วิธีวัดและเกี่ยวกับเรา</a></p></div></footer>
 {scripts}</body></html>"""
     d = os.path.join(OUT, path.strip("/"))
     os.makedirs(d, exist_ok=True)
@@ -99,7 +100,7 @@ def thai_date(iso):
 
 def buy(pid, note=""):
     p = PROD[pid]
-    meta = p["shop"] + (f" · ขายแล้ว {p['sold']} ชิ้น" if p.get("sold") else "") + (f" · {p['variant']}" if p.get("variant") else "")
+    meta = p["shop"] + (f" · {p['variant']}" if p.get("variant") else "")
     return (f'<div class="buy"><div><div class="nm">{e(p["name"])}</div><div class="meta">{e(meta)}</div>'
             f'<div class="meta">{e(note or p["why"])}</div></div><div class="pr">{thb(p["price"])}</div>'
             f'<a class="btn" href="{p["aff"]}" rel="sponsored nofollow noopener" target="_blank">ดูราคาล่าสุดที่ร้าน</a></div>')
@@ -114,18 +115,26 @@ def tbl(head, rows, num=()):
 def yes(v):
     if v is None:
         return '<span class="small">หมดเวลา</span>'
+    if v == "fix":
+        return '<span class="small">ผิดก่อน แล้วแก้เองจนถูก</span>'
     return '<span class="ok">ถูก</span>' if v else '<span class="no">ผิด</span>'
+
+
+QUANT = json.load(open(os.path.join(ROOT, "data/quant.json"))) if os.path.exists(os.path.join(ROOT, "data/quant.json")) else {}
+ENGINE = {"mlx": "MLX", "llamacpp": "llama.cpp", "llama": "llama.cpp", "ollama": "llama.cpp"}
 
 
 def bench_table():
     rows = []
     for m in ORDER:
-        b = B[m]; s = b["s"]; g = grade(m)
-        rows.append([f'<b>{e(b["name"])}</b><br><code>{e(b["tag"])}</code>', b["ram"] + " GB", e(b["proc"]),
+        b = B[m]; s = b["s"]; g = grade(m); q = QUANT.get(m, {})
+        eng = ENGINE.get(b["runner"].lower(), b["runner"] or "llama.cpp")
+        rows.append([f'<b>{e(b["name"])}</b><br><code>{e(b["tag"])}</code>', e(q.get("params") or "–"), e(f'{eng} · {q.get("quant") or "?"}'),
+                     b["ram"] + " GB", e(b["proc"]),
                      s["median_gen_tok_s"], s["median_thai_chars_per_s"], s["tokens_per_thai_char"],
                      yes(s["math_correct"]), yes(s["culture_correct"]), (f"{g}/10" if g is not None else "–"), b["load"]])
-    return tbl(["โมเดล", "ใช้หน่วยความจำ", "รันบน", "โทเคน/วินาที", "ตัวอักษรไทย/วินาที", "โทเคนต่อตัวอักษรไทย",
-                "โจทย์เลข", "ลอยกระทง", "คะแนนภาษาไทย", "โหลดครั้งแรก (วินาที)"], rows, num=(1, 3, 4, 5, 9))
+    return tbl(["โมเดล", "พารามิเตอร์", "เอนจิน · รูปแบบไฟล์", "ใช้หน่วยความจำ", "รันบน", "โทเคน/วินาที", "ตัวอักษรไทย/วินาที", "โทเคนต่อตัวอักษรไทย",
+                "โจทย์เลข", "ลอยกระทง", "คะแนนภาษาไทย", "โหลดครั้งแรก (วินาที)"], rows, num=(3, 5, 6, 7, 11))
 
 
 def best(key, pool=None, hi=True):

@@ -4,7 +4,7 @@
 Usage: python3 bench.py <model> [<model> ...]
 Writes results/<model-slug>.json with raw timings, outputs, ollama ps and memory.
 """
-import json, os, re, subprocess, sys, time, urllib.request
+import statistics, json, os, re, subprocess, sys, time, urllib.request
 
 HOST = "http://127.0.0.1:11434"
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -76,7 +76,7 @@ def run(model):
     time.sleep(2)
     res = {"model": model, "started": time.strftime("%Y-%m-%d %H:%M:%S"), "mem_free_before": mem_free_pct(),
            "options": {"temperature": 0, "seed": 42, "num_predict": 700}, "runs": []}
-    think_capable = any(k in model for k in ("qwen3", "deepseek-r1", "gpt-oss", "typhoon2.5", "gemma4"))
+    think_capable = any(k in model for k in ("qwen3", "deepseek-r1", "gpt-oss", "typhoon2.5", "typhoon2.1", "gemma4"))
     # cold load + warmup (excluded from speed stats, kept for load time)
     t0 = time.time()
     w = post("/api/generate", {"model": model, "prompt": "สวัสดี ตอบสั้น ๆ", "stream": False,
@@ -111,7 +111,7 @@ def run(model):
     res["ollama_ps_after"] = sh("ollama ps")
     res["mem_free_after"] = mem_free_pct()
     ok = [r for r in res["runs"] if "gen_tok_s" in r]
-    med = lambda xs: sorted(xs)[len(xs) // 2] if xs else None
+    med = lambda xs: round(statistics.median(xs), 2) if xs else None
     res["summary"] = {
         "median_gen_tok_s": med([r["gen_tok_s"] for r in ok]),
         "median_prefill_tok_s": med([r["prefill_tok_s"] for r in ok]),

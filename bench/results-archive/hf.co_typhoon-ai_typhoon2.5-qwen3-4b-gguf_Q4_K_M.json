@@ -122,9 +122,9 @@
  "ollama_ps_after": "NAME                                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nhf.co/typhoon-ai/typhoon2.5-qwen3-4b-gguf:Q4_K_M    dc874a0a3c82    3.2 GB    100% GPU     4096       llamacpp    4 minutes from now",
  "mem_free_after": 22,
  "summary": {
-  "median_gen_tok_s": 48.8,
-  "median_prefill_tok_s": 373.8,
-  "median_thai_chars_per_s": 77.2,
+  "median_gen_tok_s": 48.05,
+  "median_prefill_tok_s": 366.15,
+  "median_thai_chars_per_s": 73.0,
   "tokens_per_thai_char": 0.67,
   "cjk_leak_runs": 0,
   "math_correct": false,

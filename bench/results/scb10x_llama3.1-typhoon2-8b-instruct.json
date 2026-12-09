@@ -122,9 +122,9 @@
  "ollama_ps_after": "NAME                                           ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nscb10x/llama3.1-typhoon2-8b-instruct:latest    979081e0492e    5.8 GB    100% GPU     8192       llamacpp    4 minutes from now",
  "mem_free_after": 17,
  "summary": {
-  "median_gen_tok_s": 29.3,
-  "median_prefill_tok_s": 759.4,
-  "median_thai_chars_per_s": 48.3,
+  "median_gen_tok_s": 28.7,
+  "median_prefill_tok_s": 734.6,
+  "median_thai_chars_per_s": 48.25,
   "tokens_per_thai_char": 0.56,
   "cjk_leak_runs": 0,
   "math_correct": false,

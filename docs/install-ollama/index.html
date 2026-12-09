@@ -13,14 +13,21 @@
 <ol class="steps">
 <li>ต้องเป็น Mac ชิป Apple (M1 ขึ้นไป) แรม 8GB ขึ้นไป</li>
 <li>ดาวน์โหลดจาก <a href="https://ollama.com/download" rel="noopener">ollama.com/download</a> ลากแอปไปไว้ใน Applications แล้วเปิด หรือถ้าใช้ Homebrew พิมพ์ <code>brew install ollama</code> แล้ว <code>ollama serve</code></li>
-<li>เปิด Terminal แล้วพิมพ์ <code>ollama run qwen3.5:4b</code> ครั้งแรกจะดาวน์โหลดไฟล์ราว 3–4GB</li>
+<li>เปิด Terminal: กด <kbd>Cmd</kbd>+<kbd>Space</kbd> พิมพ์ <code>Terminal</code> แล้วกด Enter จะได้หน้าต่างตัวหนังสือ พิมพ์ <code>ollama run qwen3.5:4b</code> แล้วกด Enter ครั้งแรกจะดาวน์โหลดไฟล์ราว 3–4GB</li>
 <li>พิมพ์คำถามภาษาไทยได้เลย กด Ctrl+D เพื่อออก</li>
+<li>ไม่อยากพิมพ์คำสั่ง: เปิดแอป Ollama (ไอคอนรูปลามา) จะมีหน้าต่างแชท เลือกโมเดลจากเมนูด้านล่างแล้วพิมพ์ได้เหมือน ChatGPT</li>
 </ol>
 <h2>บน Windows</h2>
 <ol class="steps">
 <li>ดาวน์โหลดตัวติดตั้งจาก <a href="https://ollama.com/download" rel="noopener">ollama.com/download</a> แล้วติดตั้งตามปกติ</li>
 <li>ถ้ามีการ์ด NVIDIA ให้อัปเดตไดรเวอร์ล่าสุดก่อน Ollama จะใช้การ์ดเองอัตโนมัติ</li>
-<li>เปิด PowerShell แล้วพิมพ์ <code>ollama run qwen3.5:4b</code></li>
+<li>เปิด PowerShell: กดปุ่ม Windows พิมพ์ <code>PowerShell</code> แล้วกด Enter จากนั้นพิมพ์ <code>ollama run qwen3.5:4b</code> แล้วกด Enter</li>
+</ol>
+<h2>บน Linux</h2>
+<ol class="steps">
+<li>พิมพ์ <code>curl -fsSL https://ollama.com/install.sh | sh</code> สคริปต์ทางการจะติดตั้งและตั้งเป็นบริการ systemd ให้</li>
+<li>เช็กว่าทำงาน: <code>systemctl status ollama</code> แล้วรัน <code>ollama run qwen3.5:4b</code></li>
+<li>ถ้าเป็นเซิร์ฟเวอร์ อย่าเปิดพอร์ต 11434 ออกอินเทอร์เน็ต API ของ Ollama ไม่มีรหัสผ่าน ให้เรียกผ่าน localhost หรือ VPN เท่านั้น</li>
 </ol>
 <h2>วัดความเร็วเครื่องคุณเองได้</h2>
 <p>ใส่ <code>--verbose</code> ท้ายคำสั่ง Ollama จะบอกความเร็วหลังตอบเสร็จ ค่า <code>eval rate</code> คือโทเคนต่อวินาที เทียบกับตารางของเราได้เลย ข้างล่างคือผลจริงจากเครื่องเรา</p>
@@ -52,5 +59,5 @@ eval rate:            25.19 tokens/s</code></pre>
 <details><summary>อยากได้หน้าแชทแบบ ChatGPT</summary><p>แอป Ollama บน Mac และ Windows มีหน้าต่างแชทให้แล้ว หรือใช้ <a href="/install-lm-studio/">LM Studio</a> ซึ่งเป็นโปรแกรมแชทเต็มรูปแบบ</p></details>
 <details><summary>อยากเรียกจากโปรแกรมที่เขียนเอง</summary><p>Ollama เปิด API ที่ <code>http://localhost:11434</code> ตัวอย่าง: <code>curl http://localhost:11434/api/generate -d '{"model":"qwen3.5:4b","prompt":"สวัสดี","stream":false}'</code></p></details>
 </div></main>
-<footer><div class="wrap"><p>ลิงก์ซื้อสินค้าในเว็บนี้เป็นลิงก์พันธมิตร (affiliate) ของร้านค้าออนไลน์ ถ้าคุณซื้อผ่านลิงก์ เราได้ค่าคอมมิชชันราว 2% (สูงสุด ฿225 ต่อคำสั่งซื้อ) ราคาที่คุณจ่ายเท่าเดิม เราไม่รับเงินจากแบรนด์ และผลวัดทุกตัวเลขทำบนเครื่องของเราเอง</p><p>ราคาอัปเดตล่าสุด 9 ธ.ค. 2569 · ผลวัดทำบน MacBook Pro M2 Pro แรม 16GB ของเรา · <a href="/about/">วิธีวัดและเกี่ยวกับเรา</a></p></div></footer>
+<footer><div class="wrap"><p>ลิงก์ซื้อสินค้าในเว็บนี้เป็นลิงก์พันธมิตร (affiliate) ของร้านค้าออนไลน์ ถ้าคุณซื้อผ่านลิงก์ เราได้ค่าคอมมิชชันราว 2% (สูงสุด ฿225 ต่อคำสั่งซื้อ) ราคาที่คุณจ่ายเท่าเดิม เราไม่รับเงินจากแบรนด์ ตัวเลขที่เราวัดเองทำบน MacBook Pro M2 Pro ของเรา ตัวเลขของเครื่องอื่นมาจากแหล่งที่ลิงก์ไว้</p><p>ราคาสินค้าอัปเดตล่าสุด 9 ธ.ค. 2569 · <a href="/about/">วิธีวัดและเกี่ยวกับเรา</a></p></div></footer>
 </body></html>

@@ -6,9 +6,11 @@
  "E": "qwen3.5:4b",
  "F": "qwen3:14b",
  "G": "qwen3:8b",
- "H": "scb10x/llama3.1-typhoon2-8b-instruct",
+ "H": "scb10x/typhoon2.5-qwen3-4b",
  "I": "qwen3.5:9b",
  "J": "llama3.2:3b",
  "K": "llama3.1:8b",
- "L": "hf.co/typhoon-ai/typhoon2.5-qwen3-4b-gguf:Q4_K_M"
+ "L": "scb10x/llama3.1-typhoon2-8b-instruct",
+ "M": "scb10x/typhoon2.1-gemma3-12b",
+ "N": "iapp/chinda-qwen3-4b"
 }

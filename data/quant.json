@@ -1,0 +1,58 @@
+{
+ "deepseek-r1:8b": {
+  "quant": "Q4_K_M",
+  "params": "8.2B"
+ },
+ "gemma4:e4b": {
+  "quant": "nvfp4",
+  "params": "8.1B"
+ },
+ "scb10x/llama3.1-typhoon2-8b-instruct": {
+  "quant": "Q4_K_M",
+  "params": "8.0B"
+ },
+ "qwen3.5:4b": {
+  "quant": "nvfp4",
+  "params": "4.5B"
+ },
+ "llama3.2:3b": {
+  "quant": "Q4_K_M",
+  "params": "3.2B"
+ },
+ "qwen3:14b": {
+  "quant": "Q4_K_M",
+  "params": "14.8B"
+ },
+ "qwen3:8b": {
+  "quant": "Q4_K_M",
+  "params": "8.2B"
+ },
+ "gemma4:12b": {
+  "quant": "nvfp4",
+  "params": "12.4B"
+ },
+ "gpt-oss:20b": {
+  "quant": "MXFP4",
+  "params": "20.9B"
+ },
+ "qwen3.5:9b": {
+  "quant": "nvfp4",
+  "params": "9.7B"
+ },
+ "llama3.1:8b": {
+  "quant": "Q4_K_M",
+  "params": "8.0B"
+ },
+ "scb10x/typhoon2.5-qwen3-4b": {
+  "quant": "Q4_K_M",
+  "params": "4.0B"
+ },
+ "scb10x/typhoon2.1-gemma3-12b": {
+  "quant": "Q4_K_M",
+  "params": "11.8B"
+ },
+ "iapp/chinda-qwen3-4b": {
+  "quant": "Q4_K_M",
+  "params": "4.0B"
+ }
+}

@@ -122,12 +122,12 @@
  "ollama_ps_after": "NAME              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ndeepseek-r1:8b    6995872bfe4c    5.1 GB    100% GPU     4096       llamacpp    4 minutes from now",
  "mem_free_after": 17,
  "summary": {
-  "median_gen_tok_s": 28.4,
-  "median_prefill_tok_s": 219.2,
+  "median_gen_tok_s": 28.35,
+  "median_prefill_tok_s": 210.1,
   "median_thai_chars_per_s": 14.1,
   "tokens_per_thai_char": 1.24,
   "cjk_leak_runs": 4,
-  "math_correct": true,
+  "math_correct": false,
   "culture_correct": false
  }
 }

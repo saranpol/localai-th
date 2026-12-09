@@ -1,0 +1,133 @@
+{
+ "model": "scb10x/typhoon2.1-gemma3-12b",
+ "started": "2026-12-09 07:36:57",
+ "mem_free_before": 69,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_predict": 700
+ },
+ "runs": [
+  {
+   "name": "explain",
+   "wall_s": 5.62,
+   "gen_tokens": 96,
+   "gen_s": 5.13,
+   "gen_tok_s": 18.7,
+   "prompt_tokens": 61,
+   "prefill_tok_s": 139.2,
+   "thai_chars": 285,
+   "thai_chars_per_s": 50.8,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "สวัสดีครับนักเรียน ม.2! ท้องฟ้าเป็นสีฟ้าเพราะแสงอาทิตย์ประกอบด้วยสีต่างๆ เมื่อแสงเดินทางผ่านชั้นบรรยากาศของโลก สีฟ้าจะกระเจิงออกไปมากกว่าสีอื่นๆ ทำให้เรามองเห็นท้องฟ้าเป็นสีฟ้าครับ การกระเจิงนี้เกิดจากโมเลกุลของอากาศในชั้นบรรยากาศครับ ถ้าไม่มีชั้นบรรยากาศ ท้องฟ้าก็จะดูมืดสนิทเหมือนในอวกาศเลยครับ"
+  },
+  {
+   "name": "write",
+   "wall_s": 3.43,
+   "gen_tokens": 50,
+   "gen_s": 2.64,
+   "gen_tok_s": 18.9,
+   "prompt_tokens": 79,
+   "prefill_tok_s": 128.2,
+   "thai_chars": 144,
+   "thai_chars_per_s": 42.0,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "เรียน คุณหัวหน้า\n\nขออนุญาตเลื่อนส่งรายงานจากวันศุกร์เป็นวันจันทร์นะคะ เนื่องจากยังรอตัวเลขยอดขายจากฝ่ายบัญชีค่ะ \n\nขออภัยในความไม่สะดวกด้วยนะคะ\n\nขอบคุณค่ะ"
+  },
+  {
+   "name": "summarize",
+   "wall_s": 11.02,
+   "gen_tokens": 162,
+   "gen_s": 8.92,
+   "gen_tok_s": 18.2,
+   "prompt_tokens": 338,
+   "prefill_tok_s": 169.6,
+   "thai_chars": 377,
+   "thai_chars_per_s": 34.2,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "แน่นอนค่ะ นี่คือสรุป 3 ข้อของบทความ:\n\n1.  **ค่าไฟบ้านคิดตามอัตราก้าวหน้า:** ยิ่งใช้ไฟมาก หน่วยที่เกินขั้นถัดไปจะแพงขึ้น\n2.  **วิธีประหยัดไฟ:** ตั้งอุณหภูมิแอร์ที่ 26 องศา ล้างแผ่นกรองทุกเดือน ปิดเครื่องใช้ไฟฟ้าที่เสียบปลั๊กทิ้งไว้ และเลือกเครื่องใช้ไฟฟ้าที่มีฉลากประหยัดไฟเบอร์ห้า\n3.  **การคำนวณค่าไฟของอุปกรณ์:** คำนวณกำลังไฟเป็นวัตต์ คูณจำนวนชั่วโมงต่อวัน แล้วหารด้วยหนึ่งพันเพื่อได้หน่วยต่อวัน ก่อนคูณด้วยค่าไฟเฉลี่ยต่อหน่วย"
+  },
+  {
+   "name": "translate",
+   "wall_s": 6.37,
+   "gen_tokens": 98,
+   "gen_s": 5.34,
+   "gen_tok_s": 18.3,
+   "prompt_tokens": 112,
+   "prefill_tok_s": 129.8,
+   "thai_chars": 288,
+   "thai_chars_per_s": 45.2,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "การรันโมเดลภาษาบนคอมพิวเตอร์ของคุณเองจะช่วยรักษาความเป็นส่วนตัวของข้อมูล และไม่ต้องเสียค่าใช้จ่ายต่อข้อความ แต่การตอบสนองครั้งแรกอาจใช้เวลาสักครู่ขณะที่โมเดลโหลดเข้าสู่หน่วยความจำ หากแล็ปท็อปของคุณมีหน่วยความจำ 16 GB โมเดลที่มีพารามิเตอร์เจ็ดถึงแปดพันล้านจะเป็นจุดที่เหมาะสมระหว่างความเร็วและคุณภาพ"
+  },
+  {
+   "name": "math",
+   "wall_s": 7.75,
+   "gen_tokens": 130,
+   "gen_s": 7.04,
+   "gen_tok_s": 18.5,
+   "prompt_tokens": 77,
+   "prefill_tok_s": 122.9,
+   "thai_chars": 171,
+   "thai_chars_per_s": 22.1,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {
+    "correct": false
+   },
+   "output": "วิธีคิด:\n\n1.  **คำนวณจำนวนชุด:** ถ้าซื้อ 3 ตัว แถม 1 จะได้เสื้อ 4 ตัวต่อชุด\n2.  **จำนวนชุดที่ต้องซื้อ:** 10 ตัว / 4 ตัวต่อชุด = 2.5 ชุด\n3.  **เนื่องจากซื้อเป็นชุด:** ต้องซื้อ 3 ชุด (3 x 4 = 12 ตัว)\n4.  **ราคารวม:** 3 ชุด x (3 ตัว x 250 บาท) = 2250 บาท\n\nดังนั้น ต้องจ่ายเงินน้อยที่สุด 2250 บาท"
+  },
+  {
+   "name": "thai_culture",
+   "wall_s": 7.85,
+   "gen_tokens": 130,
+   "gen_s": 7.13,
+   "gen_tok_s": 18.2,
+   "prompt_tokens": 72,
+   "prefill_tok_s": 117.2,
+   "thai_chars": 330,
+   "thai_chars_per_s": 42.1,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {
+    "correct": true,
+    "says_month12": true
+   },
+   "output": "วันลอยกระทงตรงกับวันเพ็ญเดือนสิบสองตามปฏิทินจันทรคติไทย ซึ่งมักจะตรงกับเดือนพฤศจิกายนของปฏิทินเกรกอเรียน\n\nในวันลอยกระทง คนไทยนิยมทำบุญปล่อยนกปล่อยปลา ทำบุญที่วัด และลอยกระทงเพื่อขอขมาพระแม่คงคาและขอพรให้ชีวิตมีความสุข\n\nนอกจากนี้ ยังมีการจัดงานลอยกระทงที่สวยงามทั่วประเทศ มีทั้งการประกวดกระทง การแสดงทางวัฒนธรรม และกิจกรรมอื่นๆ ที่น่าสนใจมากมาย"
+  }
+ ],
+ "cold_load_s": 6.66,
+ "warmup_wall_s": 7.33,
+ "ollama_ps": "NAME                                   ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nscb10x/typhoon2.1-gemma3-12b:latest    349708013605    7.6 GB    100% GPU     4096       llamacpp    4 minutes from now",
+ "ollama_ps_after": "NAME                                   ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nscb10x/typhoon2.1-gemma3-12b:latest    349708013605    7.6 GB    100% GPU     4096       llamacpp    4 minutes from now",
+ "mem_free_after": 9,
+ "summary": {
+  "median_gen_tok_s": 18.4,
+  "median_prefill_tok_s": 129.0,
+  "median_thai_chars_per_s": 42.05,
+  "tokens_per_thai_char": 0.42,
+  "cjk_leak_runs": 0,
+  "math_correct": false,
+  "culture_correct": true
+ }
+}
