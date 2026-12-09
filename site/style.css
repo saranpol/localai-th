@@ -78,3 +78,9 @@ details{background:var(--card);border:1px solid #B9C6BF;padding:8px 12px;margin:
 details summary{cursor:pointer;font-weight:600}
 .small{font-size:.86rem;color:var(--ink2)}
 @media (max-width:600px){html{font-size:16px}h1{font-size:1.65rem}.buy{grid-template-columns:1fr}.buy .pr,.buy a.btn{justify-self:start;text-align:left;grid-column:1}}
+.gloss{max-width:var(--measure);background:var(--card);padding:10px 18px;margin:1em 0}
+.gloss summary{cursor:pointer;font-weight:600}
+.gloss dl{display:grid;grid-template-columns:max-content 1fr;gap:.35em 1em;margin:.6em 0}
+.gloss dt{font-weight:600}
+.gloss dd{margin:0}
+@media (max-width:560px){.gloss dl{grid-template-columns:1fr}.gloss dd{margin-bottom:.4em}}
