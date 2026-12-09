@@ -1,0 +1,26 @@
+{
+ "checked": "2026-12-09",
+ "fx_usd_thb": 33.86,
+ "fx_date": "2026-12-08",
+ "vat": 0.07,
+ "electricity_thb_per_kwh": 4.23,
+ "electricity_note": "ค่าไฟเฉลี่ยงวด ก.ย.-ธ.ค. 2569 = 3.95 บาท/หน่วย (ไม่รวม VAT) ตามมติ กกพ. 22 ก.ค. 2569 รวม VAT 7% = 4.23 บาท",
+ "subscriptions": [
+  {"id":"chatgpt-go","name":"ChatGPT Go","usd":8,"note":"ราคา USD บนหน้า chatgpt.com/pricing (9 ธ.ค. 2569) + VAT 7%"},
+  {"id":"chatgpt-plus","name":"ChatGPT Plus","usd":20,"note":"ราคา USD บนหน้า chatgpt.com/pricing (9 ธ.ค. 2569) + VAT 7%"},
+  {"id":"claude-pro","name":"Claude Pro","usd":20,"note":"$20 ต่อเดือนแบบจ่ายรายเดือน ราคายังไม่รวมภาษี (claude.com/pricing) + VAT 7%"},
+  {"id":"gemini-pro","name":"Google AI Pro (Gemini)","thb":750,"note":"฿750/เดือน บนหน้า one.google.com (9 ธ.ค. 2569)"}
+ ],
+ "products": [
+  {"id":"ddr4-32","tier":"0","kind":"แรม","name":"แรม DDR4-3200 32GB (16GB×2) HIKSEMI Armor","price":9150,"sold":"603","shop":"ร้าน Mall (Advice)","url":"https://shopee.co.th/product/62824618/28614742927","aff":"https://s.shopee.co.th/AKcm2jPolG","why":"เพิ่มแรมพีซีเก่าที่ใช้ DDR4 ให้รันโมเดล 8B บนซีพียูได้ ไม่ต้องซื้อการ์ดจอ"},
+  {"id":"rtx3060-12","tier":"20k","kind":"การ์ดจอ","name":"ZOTAC GeForce RTX 3060 Twin Edge 12GB","price":15500,"sold":"77","shop":"ร้าน Mall (Advice)","url":"https://shopee.co.th/product/62824618/41633733723","aff":"https://s.shopee.co.th/9V3f3BSQpJ","why":"การ์ดจอ VRAM 12GB ที่ถูกที่สุดในตลาดตอนนี้ รันโมเดล 8B ทั้งก้อนบนการ์ด"},
+  {"id":"ssd-1tb","tier":"20k","kind":"SSD","name":"WD_BLACK SN7100 NVMe Gen4 1TB","price":7990,"sold":"242","shop":"ร้าน Mall","url":"https://shopee.co.th/product/74778579/29723197406","aff":"https://s.shopee.co.th/AUwCF2PBQJ","why":"ไฟล์โมเดลหนึ่งตัวกิน 2–13GB ถ้าเก็บหลายตัว SSD 1TB จะเต็มช้ากว่า","variant":"ราคาตัวเลือก 1TB"},
+  {"id":"rtx5060ti-16","tier":"40k","kind":"การ์ดจอ","name":"ASUS Dual GeForce RTX 5060 Ti 16GB OC","price":30750,"sold":"31","shop":"ร้าน Mall","url":"https://shopee.co.th/product/66385302/48217161292","aff":"https://s.shopee.co.th/9fN5FURnUM","why":"VRAM 16GB รันโมเดล 14B ได้ทั้งก้อน เร็วกว่า 3060 ราว 20% ในผลวัดที่เราอ้างอิง"},
+  {"id":"mac-m6-16","tier":"40k","kind":"Mac","name":"Mac mini M6 16GB / 256GB","price":32900,"sold":"214","shop":"ร้าน Apple ทางการบนแพลตฟอร์ม","url":"https://shopee.co.th/product/989284521/57816920894","aff":"https://s.shopee.co.th/AKcm2iPG8Q","why":"แรม 16GB เท่าเครื่องที่เราวัด ใช้โมเดล 4B–9B ได้สบาย 14B ได้แบบตึง ๆ"},
+  {"id":"mac-m6-24","tier":"40k","kind":"Mac","name":"Mac mini M6 24GB / 512GB","price":39900,"sold":"41","shop":"ร้าน Mall (iStudio by SPVi)","url":"https://shopee.co.th/product/287137993/56716825737","aff":"https://s.shopee.co.th/AUwCF1OcnT","why":"แรม 24GB ทำให้โมเดล 14B และ gpt-oss 20B ลงหน่วยความจำ GPU ได้ทั้งก้อน","variant":"เลือกตัวเลือก RAM 24GB / 512GB (หน้าร้านแสดง ฿32,900–39,900)"},
+  {"id":"ddr5-32","tier":"40k","kind":"แรม","name":"แรม DDR5-5600 32GB (16GB×2) Kingston FURY Beast","price":21350,"sold":"259","shop":"ร้าน Mall","url":"https://shopee.co.th/product/17333589/24309193582","aff":"https://s.shopee.co.th/AAJLqQQS6D","why":"ถ้าประกอบพีซีใหม่ แรมระบบ 32GB ช่วยเวลาโมเดลล้นการ์ดจอ (แต่จะช้าลงมาก)"},
+  {"id":"rtx5070ti-16","tier":"80k","kind":"การ์ดจอ","name":"GIGABYTE GeForce RTX 5070 Ti Windforce OC SFF 16GB","price":54990,"sold":"","shop":"ร้าน Mall","url":"https://shopee.co.th/product/74778579/29977463443","aff":"https://s.shopee.co.th/9zzve7R5RA","why":"VRAM 16GB เท่า 5060 Ti แต่แบนด์วิดท์หน่วยความจำสูงกว่ามาก ตอบเร็วกว่า"},
+  {"id":"mac-m5pro-24","tier":"80k","kind":"Mac","name":"Mac mini M5 Pro 24GB / 512GB","price":61900,"sold":"6","shop":"ร้าน Mall (Studio 7)","url":"https://shopee.co.th/product/301786571/48166998484","aff":"https://s.shopee.co.th/9KkEqsT4AG","why":"ชิป Pro มีแบนด์วิดท์หน่วยความจำมากกว่า M6 ธรรมดา โมเดลขนาดเท่ากันตอบเร็วขึ้น"},
+  {"id":"rtx5090-32","tier":"80k","kind":"การ์ดจอ","name":"GIGABYTE AORUS GeForce RTX 5090 Master ICE 32GB","price":289900,"sold":"","shop":"ร้าน Mall","url":"https://shopee.co.th/product/1362751893/41106718470","aff":"https://s.shopee.co.th/9KkEqtTcn6","why":"ไว้ดูราคาเพื่อเทียบเท่านั้น ราคาเท่าค่า ChatGPT Plus ราว 33 ปี"}
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "ver": "0.32.2",
+ "prompt": "คำถามภาษาไทย 4 ข้อแรกของชุดทดสอบ ค่ากลาง",
+ "mlx_tps": 37.8,
+ "ollama_tps": 28.25,
+ "mlx_peak_gb": 5.27,
+ "rows": [
+  {
+   "name": "explain",
+   "gen_tps": 37.6,
+   "prompt_tps": 43.5,
+   "peak_gb": 4.89,
+   "tokens": 77
+  },
+  {
+   "name": "write",
+   "gen_tps": 38.0,
+   "prompt_tps": 187.3,
+   "peak_gb": 4.89,
+   "tokens": 80
+  },
+  {
+   "name": "summarize",
+   "gen_tps": 37.2,
+   "prompt_tps": 251.5,
+   "peak_gb": 5.27,
+   "tokens": 175
+  },
+  {
+   "name": "translate",
+   "gen_tps": 38.3,
+   "prompt_tps": 176.2,
+   "peak_gb": 5.27,
+   "tokens": 167
+  }
+ ]
+}

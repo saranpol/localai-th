@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>วิธีติดตั้ง Ollama รัน AI ภาษาไทยในเครื่อง Mac / Windows ทีละขั้น (2569)</title><meta name="description" content="สอนติดตั้ง Ollama ใช้ Qwen 3.5, Gemma 4 ภาษาไทย คำสั่งที่ใช้บ่อย วัดความเร็วด้วย --verbose แก้ปัญหาช้า ภาษาจีนปน พร้อมผลจริงจากเครื่องเรา"><link rel="canonical" href="https://localai.fa.fan/install-ollama/">
+<meta property="og:title" content="วิธีติดตั้ง Ollama รัน AI ภาษาไทยในเครื่อง Mac / Windows ทีละขั้น (2569)"><meta property="og:description" content="สอนติดตั้ง Ollama ใช้ Qwen 3.5, Gemma 4 ภาษาไทย คำสั่งที่ใช้บ่อย วัดความเร็วด้วย --verbose แก้ปัญหาช้า ภาษาจีนปน พร้อมผลจริงจากเครื่องเรา"><meta property="og:url" content="https://localai.fa.fan/install-ollama/"><meta property="og:type" content="article"><meta property="og:locale" content="th_TH">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600;700&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=20261209"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://localai.fa.fan/#website", "url": "https://localai.fa.fan/", "name": "รัน AI เอง", "inLanguage": "th"}, {"@type": "WebPage", "@id": "https://localai.fa.fan/install-ollama/#page", "url": "https://localai.fa.fan/install-ollama/", "name": "วิธีติดตั้ง Ollama รัน AI ภาษาไทยในเครื่อง Mac / Windows ทีละขั้น (2569)", "description": "สอนติดตั้ง Ollama ใช้ Qwen 3.5, Gemma 4 ภาษาไทย คำสั่งที่ใช้บ่อย วัดความเร็วด้วย --verbose แก้ปัญหาช้า ภาษาจีนปน พร้อมผลจริงจากเครื่องเรา", "isPartOf": {"@id": "https://localai.fa.fan/#website"}, "inLanguage": "th", "dateModified": "2026-12-09"}, {"@type": "HowTo", "name": "ติดตั้ง Ollama บน Mac", "step": [{"@type": "HowToStep", "text": "ดาวน์โหลด Ollama จาก ollama.com/download แล้วเปิดแอป"}, {"@type": "HowToStep", "text": "เปิด Terminal พิมพ์ ollama run qwen3.5:4b"}, {"@type": "HowToStep", "text": "พิมพ์คำถามภาษาไทย กด Ctrl+D เพื่อออก"}]}]}</script></head>
+<body><header class="top"><div class="wrap"><a class="logo" href="/">รัน <b>AI</b> เอง</a><nav aria-label="เมนู"><a href="/">เริ่มที่นี่</a><a href="/benchmark/">ผลวัดจริง</a><a href="/thai-models/">โมเดลภาษาไทย</a><a href="/calculator/">คำนวณความคุ้ม</a><a href="/budget/">ซื้ออะไรดีตามงบ</a><a href="/mac-vs-pc/">Mac หรือการ์ดจอ</a><a href="/install-ollama/" aria-current=page>ติดตั้ง Ollama</a><a href="/install-lm-studio/">ติดตั้ง LM Studio</a><a href="/faq/">คำถามที่พบบ่อย</a></nav></div></header>
+<main><div class="wrap">
+<h1>ติดตั้ง Ollama และรัน AI ภาษาไทยในเครื่อง ทีละขั้น (Mac และ Windows)</h1>
+<p class="lede read">Ollama เป็นโปรแกรมฟรีที่โหลดและรันโมเดล AI ในเครื่องด้วยคำสั่งเดียว เราใช้ตัวนี้วัดผลทุกตัวในเว็บนี้ (เวอร์ชัน 0.40.21)</p>
+<h2>บน Mac</h2>
+<ol class="steps">
+<li>ต้องเป็น Mac ชิป Apple (M1 ขึ้นไป) แรม 8GB ขึ้นไป</li>
+<li>ดาวน์โหลดจาก <a href="https://ollama.com/download" rel="noopener">ollama.com/download</a> ลากแอปไปไว้ใน Applications แล้วเปิด หรือถ้าใช้ Homebrew พิมพ์ <code>brew install ollama</code> แล้ว <code>ollama serve</code></li>
+<li>เปิด Terminal แล้วพิมพ์ <code>ollama run qwen3.5:4b</code> ครั้งแรกจะดาวน์โหลดไฟล์ราว 3–4GB</li>
+<li>พิมพ์คำถามภาษาไทยได้เลย กด Ctrl+D เพื่อออก</li>
+</ol>
+<h2>บน Windows</h2>
+<ol class="steps">
+<li>ดาวน์โหลดตัวติดตั้งจาก <a href="https://ollama.com/download" rel="noopener">ollama.com/download</a> แล้วติดตั้งตามปกติ</li>
+<li>ถ้ามีการ์ด NVIDIA ให้อัปเดตไดรเวอร์ล่าสุดก่อน Ollama จะใช้การ์ดเองอัตโนมัติ</li>
+<li>เปิด PowerShell แล้วพิมพ์ <code>ollama run qwen3.5:4b</code></li>
+</ol>
+<h2>วัดความเร็วเครื่องคุณเองได้</h2>
+<p>ใส่ <code>--verbose</code> ท้ายคำสั่ง Ollama จะบอกความเร็วหลังตอบเสร็จ ค่า <code>eval rate</code> คือโทเคนต่อวินาที เทียบกับตารางของเราได้เลย ข้างล่างคือผลจริงจากเครื่องเรา</p>
+<pre><code>$ ollama run gemma4:12b --think=false --verbose &quot;แนะนำวิธีประหยัดค่าไฟในบ้านมา 3 ข้อ สั้น ๆ&quot;
+นี่คือ 3 วิธีประหยัดค่าไฟแบบสั้นๆ ครับ:
+1. **ปรับอุณหภูมิแอร์:** ตั้งไว้ที่ 25-26 องศาเซลเซียส และล้างเครื่องบ่อยๆ
+2. **ถอดปลั๊กเครื่องใช้ไฟฟ้า:** เมื่อไม่ใช้งาน ให้ปิดสวิตช์และถอดปลั๊กออกทุกครั้ง
+3. **เปลี่ยนมาใช้หลอด LED:** และปิดไฟทุกครั้งเมื่อออกจากห้อง
+total duration:       11.791810459s
+load duration:        6.01515475s
+prompt eval count:    29 token(s)
+prompt eval duration: 1.763203959s
+prompt eval rate:     16.45 tokens/s
+eval count:           101 token(s)
+eval duration:        4.009757959s
+eval rate:            25.19 tokens/s</code></pre>
+<h2>คำสั่งที่ใช้บ่อย</h2>
+<div class="tscroll"><table><thead><tr><th>คำสั่ง</th><th>ทำอะไร</th></tr></thead><tbody><tr><td><code>ollama list</code></td><td>ดูโมเดลที่โหลดไว้ในเครื่อง</td></tr><tr><td><code>ollama ps</code></td><td>ดูโมเดลที่กำลังเปิดอยู่ ใช้หน่วยความจำเท่าไร อยู่บน GPU กี่ %</td></tr><tr><td><code>ollama pull gemma4:12b</code></td><td>โหลดโมเดลไว้ก่อนโดยยังไม่เปิด</td></tr><tr><td><code>ollama rm gemma4:12b</code></td><td>ลบโมเดลเพื่อคืนพื้นที่ดิสก์</td></tr><tr><td><code>ollama run gemma4:e4b --think=false</code></td><td>ปิดโหมดคิดก่อนตอบ ตอบไวขึ้น</td></tr><tr><td><code>ollama stop qwen3.5:4b</code></td><td>ปิดโมเดลคืนหน่วยความจำทันที (ปกติจะปิดเองหลังไม่ใช้ 5 นาที)</td></tr></tbody></table></div>
+<h2>โมเดลที่แนะนำให้เริ่ม</h2>
+<ul>
+<li>แรม 8GB: <code>ollama run qwen3.5:4b</code></li>
+<li>แรม 16GB: <code>ollama run gemma4:12b</code></li>
+<li>แรม 24GB ขึ้นไป: <code>ollama run gemma4:12b</code> แล้วลองตัวใหญ่ขึ้นอย่าง <code>gemma4:26b</code> (เรายังไม่ได้วัด เพราะเครื่องเราแรมไม่พอ)</li>
+</ul>
+<p>เหตุผลและคะแนนภาษาไทยอยู่ที่ <a href="/thai-models/">หน้าโมเดลภาษาไทย</a></p>
+<h2>ถ้ามีปัญหา</h2>
+<details><summary>ตอบช้ามาก หรือเครื่องค้าง</summary><p>โมเดลใหญ่เกินหน่วยความจำ ดูด้วย <code>ollama ps</code> ถ้าคอลัมน์ PROCESSOR ไม่ใช่ 100% GPU ให้เปลี่ยนเป็นโมเดลเล็กลง หรือปิดโปรแกรมอื่น</p></details>
+<details><summary>ตอบภาษาอังกฤษ หรือมีภาษาจีนปน</summary><p>บอกในคำถามว่า “ตอบเป็นภาษาไทย” และเลือกโมเดลที่ได้คะแนนภาษาไทยสูงในตารางของเรา</p></details>
+<details><summary>อยากได้หน้าแชทแบบ ChatGPT</summary><p>แอป Ollama บน Mac และ Windows มีหน้าต่างแชทให้แล้ว หรือใช้ <a href="/install-lm-studio/">LM Studio</a> ซึ่งเป็นโปรแกรมแชทเต็มรูปแบบ</p></details>
+<details><summary>อยากเรียกจากโปรแกรมที่เขียนเอง</summary><p>Ollama เปิด API ที่ <code>http://localhost:11434</code> ตัวอย่าง: <code>curl http://localhost:11434/api/generate -d '{"model":"qwen3.5:4b","prompt":"สวัสดี","stream":false}'</code></p></details>
+</div></main>
+<footer><div class="wrap"><p>ลิงก์ซื้อสินค้าในเว็บนี้เป็นลิงก์พันธมิตร (affiliate) ของร้านค้าออนไลน์ ถ้าคุณซื้อผ่านลิงก์ เราได้ค่าคอมมิชชันราว 2% (สูงสุด ฿225 ต่อคำสั่งซื้อ) ราคาที่คุณจ่ายเท่าเดิม เราไม่รับเงินจากแบรนด์ และผลวัดทุกตัวเลขทำบนเครื่องของเราเอง</p><p>ราคาอัปเดตล่าสุด 9 ธ.ค. 2569 · ผลวัดทำบน MacBook Pro M2 Pro แรม 16GB ของเรา · <a href="/about/">วิธีวัดและเกี่ยวกับเรา</a></p></div></footer>
+</body></html>

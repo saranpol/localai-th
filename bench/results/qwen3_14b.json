@@ -1,0 +1,133 @@
+{
+ "model": "qwen3:14b",
+ "started": "2026-12-09 04:25:47",
+ "mem_free_before": 56,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_predict": 700
+ },
+ "runs": [
+  {
+   "name": "explain",
+   "wall_s": 9.05,
+   "gen_tokens": 130,
+   "gen_s": 8.38,
+   "gen_tok_s": 15.5,
+   "prompt_tokens": 57,
+   "prefill_tok_s": 136.4,
+   "thai_chars": 242,
+   "thai_chars_per_s": 26.7,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "ท้องฟ้าเป็นสีฟ้าเพราะแสงจากดวงอาทิตย์ผ่านบรรยากาศโลก แล้วถูกกระเจิงโดยโมเลกุลในอากาศ แสงสีฟ้ามีความยาวคลื่นสั้น กระเจิงได้มากกว่าสีอื่น จึงมองเห็นท้องฟ้าเป็นสีฟ้า ขณะที่แสงสีแดงและสีเหลืองกระเจิงน้อยกว่า จึงไปถึงดวงตาเราได้มากกว่าในตอนเย็นหรือตอนตี."
+  },
+  {
+   "name": "write",
+   "wall_s": 9.9,
+   "gen_tokens": 125,
+   "gen_s": 7.74,
+   "gen_tok_s": 16.2,
+   "prompt_tokens": 87,
+   "prefill_tok_s": 134.0,
+   "thai_chars": 213,
+   "thai_chars_per_s": 21.5,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "เรียน หัวหน้า  \n\nขออภัยด้วยค่ะ/ครับ วันนี้ยังไม่สามารถส่งรายงานได้ตามกำหนดในวันศุกร์ เนื่องจากยังรอตัวเลขยอดขายจากฝ่ายบัญชี จึงขอเลื่อนการส่งรายงานไปเป็นวันจันทร์แทนค่ะ/ครับ  \n\nกรุณาอนุญาตให้เลื่อนส่งด้วยค่ะ/ครับ  \nขอบพระคุณค่ะ/ครับ"
+  },
+  {
+   "name": "summarize",
+   "wall_s": 19.18,
+   "gen_tokens": 213,
+   "gen_s": 14.34,
+   "gen_tok_s": 14.9,
+   "prompt_tokens": 535,
+   "prefill_tok_s": 147.0,
+   "thai_chars": 329,
+   "thai_chars_per_s": 17.2,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "1. การไฟฟ้าส่วนภูมิภาคใช้ระบบค่าไฟแบบอัตราก้าวหน้า ซึ่งยิ่งใช้ไฟมาก ค่าไฟต่อหน่วยจะสูงขึ้น  \n2. วิธีประหยัดไฟที่ได้ผล ได้แก่ ตั้งอุณหภูมิแอร์ให้เหมาะสม ปิดเครื่องใช้ไฟฟ้าที่ไม่ใช้ และเลือกใช้เครื่องใช้ไฟฟ้าที่ประหยัดพลังงาน  \n3. คอมพิวเตอร์ที่ทำงานตลอด 24 ชั่วโมง เช่น คอมพิวเตอร์สำหรับ AI ควรคำนวณค่าไฟอย่างถูกต้อง เพราะการ์ดจออาจใช้พลังงานสูงเมื่อทำงานเต็มที่"
+  },
+  {
+   "name": "translate",
+   "wall_s": 12.56,
+   "gen_tokens": 170,
+   "gen_s": 11.25,
+   "gen_tok_s": 15.1,
+   "prompt_tokens": 108,
+   "prefill_tok_s": 107.4,
+   "thai_chars": 295,
+   "thai_chars_per_s": 23.5,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "การใช้โมเดลภาษาบนคอมพิวเตอร์ของคุณเองช่วยให้ข้อมูลของคุณปลอดภัยและไม่มีค่าใช้จ่ายต่อข้อความใดๆ แต่คำตอบแรกอาจใช้เวลาสักพักก่อนที่โมเดลจะโหลดเข้าไปในหน่วยความจำ หากคอมพิวเตอร์แล็ปท็อปของคุณมีหน่วยความจำ 16 GB โมเดลที่มีพารามิเตอร์ประมาณ 7 ถึง 8 พันล้านมักจะเป็นจุดที่สมดุลระหว่างความเร็วและความคุณภาพที่ดีที่สุด"
+  },
+  {
+   "name": "math",
+   "wall_s": 25.59,
+   "gen_tokens": 377,
+   "gen_s": 24.73,
+   "gen_tok_s": 15.2,
+   "prompt_tokens": 93,
+   "prefill_tok_s": 150.2,
+   "thai_chars": 291,
+   "thai_chars_per_s": 11.4,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {
+    "correct": true
+   },
+   "output": "**วิธีคิดสั้น ๆ:**\n\nโปร \"ซื้อ 3 แถม 1\" หมายถึง ซื้อ 3 ตัว ได้ 4 ตัว จ่าย 3 × 250 = **750 บาท**\n\nต้องการเสื้อ 10 ตัว:\n\n- แบ่งเป็นกลุ่ม \"3 ตัว\" ได้ 3 กลุ่ม → ได้ 3 × 4 = 12 ตัว (แต่ต้องการแค่ 10 ตัว)\n- กลุ่มแรก 3 กลุ่ม → ได้ 12 ตัว → จ่าย 3 × 750 = **2,250 บาท**\n- แต่เราต้องการแค่ 10 ตัว → สามารถลดกลุ่มสุดท้ายให้เหลือ 1 ตัว (ไม่ต้องซื้อ 3 ตัวเพื่อแถม 1 ตัว)\n\n**วิธีประหยัดที่สุด:**\n\n- ซื้อ 2 กลุ่ม \"3 ตัว\" → ได้ 8 ตัว → จ่าย 2 × 750 = **1,500 บาท**\n- ซื้อเพิ่ม 2 ตัว → จ่าย 2 × 250 = **500 บาท**\n\n**รวมทั้งหมด = 1,500 + 500 = 2,000 บาท**\n\n✅ **ตอบ: 2,000 บาท**"
+  },
+  {
+   "name": "thai_culture",
+   "wall_s": 12.79,
+   "gen_tokens": 166,
+   "gen_s": 10.83,
+   "gen_tok_s": 15.3,
+   "prompt_tokens": 63,
+   "prefill_tok_s": 140.4,
+   "thai_chars": 270,
+   "thai_chars_per_s": 21.1,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {
+    "correct": false,
+    "says_month12": false
+   },
+   "output": "วันลอยกระทงตรงกับวันเพ็ญในเดือน 11 ตามปฏิทินจันทรคติไทย ซึ่งตรงกับวันที่ 11 หรือ 12 ของเดือนพฤศจิกายนในปฏิทินสุริยคติ วันนี้คนไทยมีความเชื่อว่าเป็นวันที่สิ่งไม่ดีจะลอยไปกับกระทง จึงมีการลอยกระทงเพื่อขอพรและปลดปล่อยความทุกข์ พร้อมกับจุดเทียนและทำพิธีกรรมทางศาสนาตามความเชื่อท้องถิ่นต่าง ๆ"
+  }
+ ],
+ "cold_load_s": 8.15,
+ "warmup_wall_s": 8.88,
+ "ollama_ps": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    4 minutes from now",
+ "ollama_ps_after": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3:14b    bdbd181c33f2    9.7 GB    100% GPU     4096       llamacpp    4 minutes from now",
+ "mem_free_after": 9,
+ "summary": {
+  "median_gen_tok_s": 15.3,
+  "median_prefill_tok_s": 140.4,
+  "median_thai_chars_per_s": 21.5,
+  "tokens_per_thai_char": 0.72,
+  "cjk_leak_runs": 0,
+  "math_correct": true,
+  "culture_correct": false
+ }
+}

@@ -76,7 +76,7 @@ def run(model):
     time.sleep(2)
     res = {"model": model, "started": time.strftime("%Y-%m-%d %H:%M:%S"), "mem_free_before": mem_free_pct(),
            "options": {"temperature": 0, "seed": 42, "num_predict": 700}, "runs": []}
-    think_capable = any(k in model for k in ("qwen3", "deepseek-r1", "gpt-oss", "typhoon2.5"))
+    think_capable = any(k in model for k in ("qwen3", "deepseek-r1", "gpt-oss", "typhoon2.5", "gemma4"))
     # cold load + warmup (excluded from speed stats, kept for load time)
     t0 = time.time()
     w = post("/api/generate", {"model": model, "prompt": "สวัสดี ตอบสั้น ๆ", "stream": False,

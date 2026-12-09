@@ -4,4 +4,5 @@ for m in gemma4:e4b qwen3.5:4b qwen3:8b llama3.1:8b scb10x/llama3.1-typhoon2-8b-
   until grep -A2 "^== $m " pull.log | grep -q '^rc='; do sleep 20; done
   HEAVY_GB=6 ~/.config/aitoldyou/bin/heavy other -- python3 bench.py "$m"
 done
+HEAVY_GB=6 ~/.config/aitoldyou/bin/heavy other -- python3 bench.py gemma4:e4b
 echo BENCHDONE

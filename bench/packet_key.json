@@ -1,0 +1,14 @@
+{
+ "A": "gemma4:12b",
+ "B": "deepseek-r1:8b",
+ "C": "gpt-oss:20b",
+ "D": "gemma4:e4b",
+ "E": "qwen3.5:4b",
+ "F": "qwen3:14b",
+ "G": "qwen3:8b",
+ "H": "scb10x/llama3.1-typhoon2-8b-instruct",
+ "I": "qwen3.5:9b",
+ "J": "llama3.2:3b",
+ "K": "llama3.1:8b",
+ "L": "hf.co/typhoon-ai/typhoon2.5-qwen3-4b-gguf:Q4_K_M"
+}

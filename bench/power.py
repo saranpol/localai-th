@@ -30,7 +30,7 @@ def run(model):
     time.sleep(5)
     idle = sample(15)
     body = {"model": model, "prompt": PROMPT, "stream": False, "options": {"temperature": 0, "seed": 42, "num_predict": 900}}
-    if any(k in model for k in ("qwen3", "deepseek-r1", "typhoon2.5")):
+    if any(k in model for k in ("qwen3", "deepseek-r1", "typhoon2.5", "gemma4")):
         body["think"] = False
     # load first so we measure generation, not disk reads
     urllib.request.urlopen(urllib.request.Request(HOST + "/api/generate", json.dumps({"model": model, "prompt": "hi", "stream": False, "options": {"num_predict": 1}}).encode(), {"Content-Type": "application/json"}), timeout=600).read()

@@ -1,0 +1,133 @@
+{
+ "model": "llama3.1:8b",
+ "started": "2026-12-09 04:10:03",
+ "mem_free_before": 58,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_predict": 700
+ },
+ "runs": [
+  {
+   "name": "explain",
+   "wall_s": 2.61,
+   "gen_tokens": 75,
+   "gen_s": 2.36,
+   "gen_tok_s": 31.8,
+   "prompt_tokens": 47,
+   "prefill_tok_s": 209.4,
+   "thai_chars": 155,
+   "thai_chars_per_s": 59.4,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "ท้องฟ้าเป็นสีฟ้าเพราะแสงแดดที่มาจากดวงอาทิตย์มีส่วนประกอบของสีหลายสี แต่สีฟ้าเป็นสีที่เห็นได้ชัดเจนที่สุด ส่วนประกอบของสีฟ้าในแสงแดดมาจากก๊าซในบรรยากาศของโลก"
+  },
+  {
+   "name": "write",
+   "wall_s": 2.27,
+   "gen_tokens": 61,
+   "gen_s": 1.93,
+   "gen_tok_s": 31.6,
+   "prompt_tokens": 74,
+   "prefill_tok_s": 235.1,
+   "thai_chars": 106,
+   "thai_chars_per_s": 46.8,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "\"สวัสดีค่ะ หัวหน้า ผม/ดิฉันขอเลื่อนส่งรายงานจากวันศุกร์เป็นวันจันทร์ เพราะรอตัวเลขยอดขายจากฝ่ายบัญชี ขอขอบคุณค่ะ\""
+  },
+  {
+   "name": "summarize",
+   "wall_s": 11.83,
+   "gen_tokens": 301,
+   "gen_s": 10.05,
+   "gen_tok_s": 29.9,
+   "prompt_tokens": 448,
+   "prefill_tok_s": 257.6,
+   "thai_chars": 554,
+   "thai_chars_per_s": 46.8,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "1.  การไฟฟ้าส่วนภูมิภาคคิดค่าไฟบ้านแบบอัตราก้าวหน้า หมายความว่ายิ่งใช้ไฟมาก หน่วยที่เกินขั้นถัดไปจะแพงขึ้น นอกจากค่าพลังงานไฟฟ้าแล้ว ในบิลยังมีค่าบริการรายเดือน ค่าเอฟที ซึ่งปรับทุกสี่เดือนตามต้นทุนเชื้อเพลิง และภาษีมูลค่าเพิ่มร้อยละเจ็ด\n2.  วิธีประหยัดที่ได้ผลจริงคือ ตั้งอุณหภูมิแอร์ที่ยี่สิบหกองศา ล้างแผ่นกรองทุกเดือน ปิดเครื่องใช้ไฟฟ้าที่เสียบปลั๊กทิ้งไว้ และเลือกเครื่องใช้ไฟฟ้าที่มีฉลากประหยัดไฟเบอร์ห้า\n3.  คอมพิวเตอร์ที่เปิดทำงานตลอดยี่สิบสี่ชั่วโมง เช่น เครื่องที่ใช้รันโมเดลปัญญาประดิษฐ์ ควรคำนวณกำลังไฟเป็นวัตต์ คูณจำนวนชั่วโมงต่อวัน แล้วหารด้วยหนึ่งพันเพื่อได้หน่วยต่อวัน"
+  },
+  {
+   "name": "translate",
+   "wall_s": 4.39,
+   "gen_tokens": 117,
+   "gen_s": 3.97,
+   "gen_tok_s": 29.5,
+   "prompt_tokens": 99,
+   "prefill_tok_s": 260.7,
+   "thai_chars": 249,
+   "thai_chars_per_s": 56.7,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "การทำงานของโมเดลภาษาในคอมพิวเตอร์ของคุณจะทำให้ข้อมูลของคุณเป็นส่วนตัวและไม่มีค่าใช้จ่ายต่อข้อความ แต่คำตอบแรกอาจใช้เวลาไม่กี่วินาทีในการโหลดเข้าในหน่วยความจำ หากคอมพิวเตอร์ของคุณมีหน่วยความจำ 16 GB โมเดลที่มี 7-8 พารามิเตอร์จะเหมาะสมที่สุดระหว่างความเร็วและคุณภาพ"
+  },
+  {
+   "name": "math",
+   "wall_s": 2.86,
+   "gen_tokens": 75,
+   "gen_s": 2.48,
+   "gen_tok_s": 30.3,
+   "prompt_tokens": 73,
+   "prefill_tok_s": 203.5,
+   "thai_chars": 65,
+   "thai_chars_per_s": 22.7,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {
+    "correct": false
+   },
+   "output": "หากต้องการเสื้อ 10 ตัว เราจะซื้อ 3 ตัวจริง + 7 ตัวแถม\n\n3 ตัวจริง = 3 x 250 = 750 บาท\n\n7 ตัวแถม = 1 x 250 = 250 บาท\n\nรวม = 750 + 250 = 1,000 บาท"
+  },
+  {
+   "name": "thai_culture",
+   "wall_s": 2.58,
+   "gen_tokens": 71,
+   "gen_s": 2.31,
+   "gen_tok_s": 30.8,
+   "prompt_tokens": 52,
+   "prefill_tok_s": 210.5,
+   "thai_chars": 134,
+   "thai_chars_per_s": 52.0,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {
+    "correct": true,
+    "says_month12": true
+   },
+   "output": "วันลอยกระทงตรงกับวันขึ้น 15 ค่ำ เดือน 12 ตามปฏิทินจันทรคติไทย คนไทยนิยมทำการลอยกระทง โดยจะนำกระทงไปลอยในน้ำ โดยมักจะทำการลอยกระทงในแม่น้ำเจ้าพระยา"
+  }
+ ],
+ "cold_load_s": 4.09,
+ "warmup_wall_s": 4.33,
+ "ollama_ps": "NAME           ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nllama3.1:8b    46e0c10c039e    5.3 GB    100% GPU     4096       llamacpp    4 minutes from now",
+ "ollama_ps_after": "NAME           ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nllama3.1:8b    46e0c10c039e    5.3 GB    100% GPU     4096       llamacpp    4 minutes from now",
+ "mem_free_after": 18,
+ "summary": {
+  "median_gen_tok_s": 30.8,
+  "median_prefill_tok_s": 235.1,
+  "median_thai_chars_per_s": 52.0,
+  "tokens_per_thai_char": 0.55,
+  "cjk_leak_runs": 0,
+  "math_correct": false,
+  "culture_correct": true
+ }
+}

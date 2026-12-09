@@ -1,0 +1,89 @@
+{
+ "model": "gpt-oss:20b",
+ "started": "2026-12-09 04:32:04",
+ "mem_free_before": 52,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_predict": 700
+ },
+ "runs": [
+  {
+   "name": "explain",
+   "wall_s": 575.81,
+   "gen_tokens": 117,
+   "gen_s": 524.19,
+   "gen_tok_s": 0.2,
+   "prompt_tokens": 102,
+   "prefill_tok_s": 2.7,
+   "thai_chars": 194,
+   "thai_chars_per_s": 0.3,
+   "thinking_chars": 34,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "ท้องฟ้าดูเป็นสีฟ้าเพราะแสงอาทิตย์ที่มีสีสันหลายสีกระจายออกไปในอากาศโดยเฉพาะสีฟ้า (ความยาวคลื่นสั้น) มากกว่าสีอื่น ๆ เมื่อโมเลกุลของอากาศและอนุภาคเล็ก ๆ กระจายแสงฟ้าไปในทิศทางต่าง ๆ ทำให้เรามองเห็นฟ้าสีฟ้า."
+  },
+  {
+   "name": "write",
+   "wall_s": 279.35,
+   "gen_tokens": 66,
+   "gen_s": 241.8,
+   "gen_tok_s": 0.3,
+   "prompt_tokens": 115,
+   "prefill_tok_s": 4.6,
+   "thai_chars": 125,
+   "thai_chars_per_s": 0.4,
+   "thinking_chars": 23,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "เรียนหัวหน้า,\n\nขออนุญาตเลื่อนส่งรายงานจากวันศุกร์เป็นวันจันทร์ เนื่องจากรอตัวเลขยอดขายจากฝ่ายบัญชีเพื่อความถูกต้อง\n\nขอขอบคุณครับ/ค่ะ"
+  },
+  {
+   "name": "summarize",
+   "error": "timed out"
+  },
+  {
+   "name": "translate",
+   "wall_s": 634.49,
+   "gen_tokens": 123,
+   "gen_s": 582.79,
+   "gen_tok_s": 0.2,
+   "prompt_tokens": 147,
+   "prefill_tok_s": 4.6,
+   "thai_chars": 268,
+   "thai_chars_per_s": 0.4,
+   "thinking_chars": 26,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "การรันโมเดลภาษาในเครื่องของคุณเองจะทำให้ข้อมูลของคุณเป็นส่วนตัวและไม่เสียค่าใช้จ่ายต่อข้อความ แต่คำตอบแรกอาจใช้เวลาสักครู่ขณะโมเดลโหลดเข้าไปในหน่วยความจำ หากโน้ตบุ๊กของคุณมีหน่วยความจำ 16 GB โมเดลที่มีพารามิเตอร์ประมาณ 7–8 พันล้านมักจะเป็นจุดที่เหมาะสมที่สุดระหว่างความเร็วและคุณภาพ"
+  },
+  {
+   "name": "math",
+   "error": "timed out"
+  },
+  {
+   "name": "thai_culture",
+   "error": "timed out"
+  }
+ ],
+ "cold_load_s": 349.66,
+ "warmup_wall_s": 442.79,
+ "ollama_ps": "NAME           ID              SIZE     PROCESSOR          CONTEXT    RUNNER      UNTIL              \ngpt-oss:20b    f38aa0c53da5    13 GB    18%/82% CPU/GPU    4096       llamacpp    4 minutes from now",
+ "ollama_ps_after": "NAME           ID              SIZE     PROCESSOR          CONTEXT    RUNNER      UNTIL              \ngpt-oss:20b    f38aa0c53da5    13 GB    18%/82% CPU/GPU    4096       llamacpp    4 minutes from now",
+ "mem_free_after": 3,
+ "summary": {
+  "median_gen_tok_s": 0.2,
+  "median_prefill_tok_s": 4.6,
+  "median_thai_chars_per_s": 0.4,
+  "tokens_per_thai_char": 0.52,
+  "cjk_leak_runs": 0,
+  "math_correct": null,
+  "culture_correct": null
+ }
+}

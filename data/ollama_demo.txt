@@ -1,0 +1,13 @@
+$ ollama run gemma4:12b --think=false --verbose "แนะนำวิธีประหยัดค่าไฟในบ้านมา 3 ข้อ สั้น ๆ"
+นี่คือ 3 วิธีประหยัดค่าไฟแบบสั้นๆ ครับ:
+1. **ปรับอุณหภูมิแอร์:** ตั้งไว้ที่ 25-26 องศาเซลเซียส และล้างเครื่องบ่อยๆ
+2. **ถอดปลั๊กเครื่องใช้ไฟฟ้า:** เมื่อไม่ใช้งาน ให้ปิดสวิตช์และถอดปลั๊กออกทุกครั้ง
+3. **เปลี่ยนมาใช้หลอด LED:** และปิดไฟทุกครั้งเมื่อออกจากห้อง
+total duration:       11.791810459s
+load duration:        6.01515475s
+prompt eval count:    29 token(s)
+prompt eval duration: 1.763203959s
+prompt eval rate:     16.45 tokens/s
+eval count:           101 token(s)
+eval duration:        4.009757959s
+eval rate:            25.19 tokens/s

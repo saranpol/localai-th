@@ -1,0 +1,115 @@
+{
+ "apple": {
+  "src": "https://github.com/ggml-org/llama.cpp/discussions/4167",
+  "test": "LLaMA 7B Q4_0, llama-bench tg128 (โทเคน/วินาที)",
+  "note": "แถว M5/M6 วัดด้วย llama.cpp รุ่นใหม่กว่าแถว M1–M4 จึงเทียบข้ามกลุ่มได้ไม่ตรงนัก",
+  "rows": [
+   [
+    "M2 Pro (GPU 19 คอร์) แบบเครื่องที่เราใช้",
+    200,
+    38.86
+   ],
+   [
+    "M4 (GPU 10 คอร์)",
+    120,
+    24.11
+   ],
+   [
+    "M4 Pro (GPU 20 คอร์)",
+    273,
+    50.74
+   ],
+   [
+    "M5 (GPU 10 คอร์)",
+    154,
+    31.88
+   ],
+   [
+    "M6 (GPU 12 คอร์) แบบ Mac mini รุ่นปัจจุบัน",
+    170,
+    35.74
+   ],
+   [
+    "M5 Pro (GPU 16 คอร์) แบบ Mac mini M5 Pro",
+    307,
+    67.59
+   ]
+  ]
+ },
+ "nvidia": {
+  "src": "https://github.com/ggml-org/llama.cpp/discussions/15013",
+  "test": "Llama 2 7B Q4_0, llama-bench tg128 (โทเคน/วินาที)",
+  "rows": [
+   [
+    "RTX 3060 12GB",
+    12,
+    76.9
+   ],
+   [
+    "RTX 4060 Ti 8GB",
+    8,
+    64.0
+   ],
+   [
+    "RTX 5060 Ti 16GB",
+    16,
+    93.5
+   ],
+   [
+    "RTX 3090 24GB",
+    24,
+    161.9
+   ],
+   [
+    "RTX 4090 24GB",
+    24,
+    189.0
+   ]
+  ]
+ },
+ "gpu14b": {
+  "src": "https://computingforgeeks.com/best-gpu-under-500-ai/",
+  "rows": [
+   [
+    "RTX 3060 12GB",
+    "Qwen3 14B",
+    35.1
+   ],
+   [
+    "RTX 4060 Ti 16GB",
+    "Qwen3 14B",
+    27.4
+   ]
+  ]
+ },
+ "tgp": {
+  "src": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+  "rows": {
+   "rtx3060-12": 170,
+   "rtx5060ti-16": 180,
+   "rtx5070ti-16": 300,
+   "rtx5090-32": 575
+  }
+ },
+ "macpower": {
+  "src": "https://support.apple.com/en-us/103253",
+  "note": "วัดจากปลั๊กผนัง รวมการสูญเสียของแหล่งจ่ายไฟ (Apple)",
+  "rows": {
+   "mac-m6-16": {
+    "idle": 4,
+    "max": 70,
+    "label": "Mac mini (M6) 16GB"
+   },
+   "mac-m6-24": {
+    "idle": 4,
+    "max": 70,
+    "label": "Mac mini (M6)"
+   },
+   "mac-m5pro-24": {
+    "idle": 6,
+    "max": 145,
+    "label": "Mac mini (M5 Pro) 64GB/8TB"
+   }
+  }
+ }
+}

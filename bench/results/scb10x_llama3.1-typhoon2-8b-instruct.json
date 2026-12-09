@@ -1,0 +1,133 @@
+{
+ "model": "scb10x/llama3.1-typhoon2-8b-instruct",
+ "started": "2026-12-09 04:12:08",
+ "mem_free_before": 49,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_predict": 700
+ },
+ "runs": [
+  {
+   "name": "explain",
+   "wall_s": 5.68,
+   "gen_tokens": 146,
+   "gen_s": 5.31,
+   "gen_tok_s": 27.5,
+   "prompt_tokens": 234,
+   "prefill_tok_s": 999.1,
+   "thai_chars": 286,
+   "thai_chars_per_s": 50.4,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "ท้องฟ้าเป็นสีฟ้าเพราะมีแก๊สไนโตรเจนและออกซิเจนอยู่ในชั้นบรรยากาศ ซึ่งแสงแดดที่เรามองเห็นนั้นประกอบด้วยหลายสี โดยเฉพาะสีน้ำเงินและเขียว แสงสีน้ำเงินจะถูกดูดซับโดยโมเลกุลของแก๊สในชั้นบรรยากาศน้อยกว่าสีอื่น ๆ ทำให้เรามองเห็นท้องฟ้าเป็นสีฟ้า นอกจากนี้ สีฟ้ายังช่วยให้เรารู้สึกสงบและผ่อนคลายอีกด้วย"
+  },
+  {
+   "name": "write",
+   "wall_s": 2.7,
+   "gen_tokens": 68,
+   "gen_s": 2.32,
+   "gen_tok_s": 29.3,
+   "prompt_tokens": 261,
+   "prefill_tok_s": 759.4,
+   "thai_chars": 130,
+   "thai_chars_per_s": 48.2,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "สวัสดีค่ะ หัวหน้า\n\nขออนุญาตเลื่อนส่งรายงานจากวันศุกร์เป็นวันจันทร์ค่ะ เนื่องจากรอตัวเลขยอดขายจากฝ่ายบัญชีอยู่ค่ะ\n\nขอบคุณมากค่ะ\n\n[ชื่อของคุณ]"
+  },
+  {
+   "name": "summarize",
+   "wall_s": 15.02,
+   "gen_tokens": 370,
+   "gen_s": 13.15,
+   "gen_tok_s": 28.1,
+   "prompt_tokens": 635,
+   "prefill_tok_s": 370.4,
+   "thai_chars": 700,
+   "thai_chars_per_s": 46.6,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "1. การไฟฟ้าส่วนภูมิภาคคิดค่าไฟแบบอัตราก้าวหน้า หมายความว่ายิ่งใช้ไฟมาก หน่วยที่เกินขั้นถัดไปจะแพงขึ้น นอกจากค่าพลังงานไฟฟ้าแล้ว ในบิลยังมีค่าบริการรายเดือน ค่าเอฟที และภาษีมูลค่าเพิ่มร้อยละเจ็ด\n\n2. บ้านที่เปิดเครื่องปรับอากาศทั้งวันในหน้าร้อนมักพบว่าบิลเดือนเมษายนสูงกว่าเดือนธันวาคมเกือบเท่าตัว วิธีประหยัดที่ได้ผลจริงคือ ตั้งอุณหภูมิแอร์ที่ยี่สิบหกองศา ล้างแผ่นกรองทุกเดือน ปิดเครื่องใช้ไฟฟ้าที่เสียบปลั๊กทิ้งไว้ และเลือกเครื่องใช้ไฟฟ้าที่มีฉลากประหยัดไฟเบอร์ห้า\n\n3. คอมพิวเตอร์ที่เปิดทำงานตลอดยี่สิบสี่ชั่วโมง เช่น เครื่องที่ใช้รันโมเดลปัญญาประดิษฐ์ ควรคำนวณกำลังไฟเป็นวัตต์ คูณจำนวนชั่วโมงต่อวัน แล้วหารด้วยหนึ่งพันเพื่อได้หน่วยต่อวัน ก่อนคูณด้วยค่าไฟเฉลี่ยต่อหน่วย หลายคนประเมินค่าไฟของการ์ดจอต่ำเกินไป เพราะดูแค่ตอนเครื่องว่าง"
+  },
+  {
+   "name": "translate",
+   "wall_s": 5.55,
+   "gen_tokens": 134,
+   "gen_s": 4.86,
+   "gen_tok_s": 27.6,
+   "prompt_tokens": 286,
+   "prefill_tok_s": 617.0,
+   "thai_chars": 273,
+   "thai_chars_per_s": 49.2,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {},
+   "output": "การรันโมเดลภาษาบนคอมพิวเตอร์ของคุณจะทำให้ข้อมูลของคุณเป็นส่วนตัวและไม่มีค่าใช้จ่ายต่อข้อความ แต่คำตอบแรกอาจใช้เวลาไม่กี่วินาทีในขณะที่โมเดลโหลดเข้าไปในหน่วยความจำ หากแล็ปท็อปของคุณมีหน่วยความจำ 16 GB โมเดลที่มีพารามิเตอร์เจ็ดถึงแปดพันล้านตัวมักจะเป็นจุดสมดุลระหว่างความเร็วและคุณภาพ"
+  },
+  {
+   "name": "math",
+   "wall_s": 5.04,
+   "gen_tokens": 142,
+   "gen_s": 4.63,
+   "gen_tok_s": 30.7,
+   "prompt_tokens": 260,
+   "prefill_tok_s": 709.8,
+   "thai_chars": 165,
+   "thai_chars_per_s": 32.7,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {
+    "correct": false
+   },
+   "output": "ถ้าต้องการเสื้อ 10 ตัว และมีโปรซื้อ 3 แถม 1 จะต้องซื้อเสื้อ 7 ตัว (3 ตัวแรกซื้อ 3 แถม 1) และเสื้อ 3 ตัว (ซื้อ 3 ตัว) ดังนั้น เสื้อ 7 ตัวแรกจะเสียเงิน 250 x 7 = 1,750 บาท และเสื้อ 3 ตัวสุดท้ายจะเสียเงิน 250 x 3 = 750 บาท รวมเป็นเงินทั้งหมด 1,750 + 750 = 2,500 บาท"
+  },
+  {
+   "name": "thai_culture",
+   "wall_s": 3.23,
+   "gen_tokens": 90,
+   "gen_s": 2.93,
+   "gen_tok_s": 30.7,
+   "prompt_tokens": 239,
+   "prefill_tok_s": 924.7,
+   "thai_chars": 156,
+   "thai_chars_per_s": 48.3,
+   "thinking_chars": 0,
+   "cjk_chars": 0,
+   "other_script_chars": 0,
+   "done_reason": "stop",
+   "checks": {
+    "correct": true,
+    "says_month12": true
+   },
+   "output": "วันลอยกระทงตรงกับวันขึ้น 15 ค่ำ เดือน 12 ตามปฏิทินจันทรคติไทย คนไทยนิยมทำกระทงจากวัสดุธรรมชาติ เช่น ใบตองและดอกไม้ แล้วนำไปลอยในน้ำเพื่อขอขมาพระแม่คงคาและปล่อยทุกข์ออกไป"
+  }
+ ],
+ "cold_load_s": 4.45,
+ "warmup_wall_s": 5.84,
+ "ollama_ps": "NAME                                           ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nscb10x/llama3.1-typhoon2-8b-instruct:latest    979081e0492e    5.8 GB    100% GPU     8192       llamacpp    4 minutes from now",
+ "ollama_ps_after": "NAME                                           ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nscb10x/llama3.1-typhoon2-8b-instruct:latest    979081e0492e    5.8 GB    100% GPU     8192       llamacpp    4 minutes from now",
+ "mem_free_after": 17,
+ "summary": {
+  "median_gen_tok_s": 29.3,
+  "median_prefill_tok_s": 759.4,
+  "median_thai_chars_per_s": 48.3,
+  "tokens_per_thai_char": 0.56,
+  "cjk_leak_runs": 0,
+  "math_correct": false,
+  "culture_correct": true
+ }
+}
