@@ -101,8 +101,9 @@ def thai_date(iso):
 def buy(pid, note=""):
     p = PROD[pid]
     meta = p["shop"] + (f" · {p['variant']}" if p.get("variant") else "")
+    oos = f'<div class="meta"><b>{e(p["stock_note"])}</b></div>' if p.get("stock_note") else ""
     return (f'<div class="buy"><div><div class="nm">{e(p["name"])}</div><div class="meta">{e(meta)}</div>'
-            f'<div class="meta">{e(note or p["why"])}</div></div><div class="pr">{thb(p["price"])}</div>'
+            f'<div class="meta">{e(note or p["why"])}</div>{oos}</div><div class="pr">{thb(p["price"])}</div>'
             f'<a class="btn" href="{p["aff"]}" rel="sponsored nofollow noopener" target="_blank">ดูราคาล่าสุดที่ร้าน</a></div>')
 
 
