@@ -76,7 +76,8 @@ def page(path, title, desc, body, jsonld=None, scripts=""):
     doc = f"""<!doctype html>
 <html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{canon}">
-<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{canon}"><meta property="og:type" content="article"><meta property="og:locale" content="th_TH">
+<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{canon}"><meta property="og:type" content="article"><meta property="og:locale" content="th_TH"><meta property="og:site_name" content="รัน AI เอง">
+<meta property="og:image" content="{SITE}/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600;700&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css?v={VER}">{ld}</head>
@@ -171,7 +172,7 @@ if __name__ == "__main__":
                 p = os.path.join(OUT, x)
                 shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
     os.makedirs(OUT, exist_ok=True)
-    for f in ("style.css", "calc.js", "replay.js"):
+    for f in ("style.css", "calc.js", "replay.js", "og.jpg"):
         shutil.copy(os.path.join(ROOT, "site", f), OUT)
     build_all()
     urls = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{P['checked']}</lastmod></url>" for p in PAGES)
