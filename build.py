@@ -80,7 +80,7 @@ def page(path, title, desc, body, jsonld=None, scripts=""):
 <meta property="og:image" content="{SITE}/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600;700&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v={VER}">{ld}</head>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css?v={VER}">{ld}</head>
 <body><header class="top"><div class="wrap"><a class="logo" href="/">รัน <b>AI</b> เอง</a><nav aria-label="เมนู">{nav}</nav></div></header>
 <main><div class="wrap">{body}</div></main>
 <footer><div class="wrap"><p>{e(DISC)}</p><p>ราคาสินค้าอัปเดตล่าสุด {thai_date(P['checked'])} · <a href="/about/">วิธีวัดและเกี่ยวกับเรา</a></p></div></footer>
@@ -172,7 +172,7 @@ if __name__ == "__main__":
                 p = os.path.join(OUT, x)
                 shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
     os.makedirs(OUT, exist_ok=True)
-    for f in ("style.css", "calc.js", "replay.js", "og.jpg"):
+    for f in ("style.css", "calc.js", "replay.js", "og.jpg", "favicon.svg"):
         shutil.copy(os.path.join(ROOT, "site", f), OUT)
     build_all()
     urls = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{P['checked']}</lastmod></url>" for p in PAGES)
