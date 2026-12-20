@@ -172,7 +172,7 @@ if __name__ == "__main__":
                 p = os.path.join(OUT, x)
                 shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
     os.makedirs(OUT, exist_ok=True)
-    for f in ("style.css", "calc.js", "replay.js", "og.jpg", "favicon.svg"):
+    for f in ("style.css", "calc.js", "replay.js", "og.jpg", "favicon.svg", "164213a895118ad8fd2870fe2f670b64.txt"):
         shutil.copy(os.path.join(ROOT, "site", f), OUT)
     build_all()
     urls = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{P['checked']}</lastmod></url>" for p in PAGES)
